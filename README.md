@@ -1,6 +1,6 @@
 # The Runge–Kutta discretisation of the Lorenz system has a unique physical measure near the attractor for small steps
 
-Paper: *The Runge–Kutta discretisation of the Lorenz system has a unique physical measure near the attractor for small steps* (link to be added).
+Paper: *The Runge–Kutta discretisation of the Lorenz system has a unique physical measure near the attractor for small steps* ([doi:10.5281/zenodo.25296043](https://doi.org/10.5281/zenodo.25296043)).
 
 Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper and in this repository were produced by AI systems in research directed by the author at XTT.
 

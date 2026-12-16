@@ -19,3 +19,14 @@ keywords:
   - "transfer operator"
   - "interval arithmetic"
   - "Lean 4"
+preferred-citation:
+  type: unpublished
+  title: "The Runge–Kutta discretisation of the Lorenz system has a unique physical measure near the attractor for small steps"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.25296043"
+  url: "https://doi.org/10.5281/zenodo.25296043"
+  year: 2026
