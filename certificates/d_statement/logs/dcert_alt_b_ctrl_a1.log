@@ -1,0 +1,25 @@
+params d_statement/dcert_params.txt engine alt stage b 1 1e-7 2 1 100 L  cells 7259
+pieces U of [-a, a]: 100, shared endpoints, cover [-a, a]: 1
+B in N and in {y<x}: 0
+FAIL: B not in N_R
+EXCEPTION: PoincareMap error: possible nontransversal return to the section 
+
+The set:{[-12.2011, 2.34163],[-28.0994, 10.6579],[-4.89496, 29.7227]}
+The set before problem:{[-12.2011, 2.34163],[-28.0994, 10.6579],[-4.89496, 29.7227]}
+Computed enclosure on the set: {[-14.7702, 5.08017],[-28.8021, 13.4079],[-2.54335, 28.928]}
+Vector field on enclosure: {[-338.822, 281.781],[-573.933, 598.319],[-275.178, 432.195]}
+Section value on the enclosure: [-29.5433, 1.92797]
+Section gradient on the enclosure: {[0, 0],[0, 0],[1, 1]}
+Inner product of vector field and section gradient: [-275.178, 432.195]
+
+FAIL: exception: PoincareMap error: possible nontransversal return to the section 
+
+The set:{[-12.2011, 2.34163],[-28.0994, 10.6579],[-4.89496, 29.7227]}
+The set before problem:{[-12.2011, 2.34163],[-28.0994, 10.6579],[-4.89496, 29.7227]}
+Computed enclosure on the set: {[-14.7702, 5.08017],[-28.8021, 13.4079],[-2.54335, 28.928]}
+Vector field on enclosure: {[-338.822, 281.781],[-573.933, 598.319],[-275.178, 432.195]}
+Section value on the enclosure: [-29.5433, 1.92797]
+Section gradient on the enclosure: {[0, 0],[0, 0],[1, 1]}
+Inner product of vector field and section gradient: [-275.178, 432.195]
+
+NOT CERTIFIED: first failure at B not in N_R

@@ -1,0 +1,353 @@
+kappa = 1, cone rotation = 10 deg, interior margin [0.00000000099999999999999999999999999999999999999998201, 0.00000000100000000000000000000000000000000000000000339] deg
+
+d_statement/out/dcert_alt_c9.json: j = 9 (leaf of h10), engine alt, alpha 0.01, H 0.005, r_h 2.056061990285369e-11
+  alpha - r_h - kappa (H + r_h) in [4.9999999589e-03, 4.9999999589e-03]
+  pieces Q: 8 x 4 grid with shared endpoints covering [-alpha, alpha] x [-H, H]: True
+FAIL: j=9 piece 0 cell (-1115, -711) edge +: image angle [5.8187, 7.0502] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+FAIL: j=9 piece 0 cell (-1115, -711) edge -: image angle [5.6152, 7.2048] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+  piece  0 u [-0.01, -0.0075] v [-0.005, -0.0025]: [P] cells [(-1115, -711)]; det DP (Liouville) [1.896655e-04, 1.902500e-04], over the interval matrix [-0.004672640364237007, 0.005039222811068]
+FAIL: j=9 piece 1 cell (-1115, -711) edge +: image angle [5.8187, 7.0501] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+FAIL: j=9 piece 1 cell (-1115, -711) edge -: image angle [5.6155, 7.2046] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+  piece  1 u [-0.01, -0.0075] v [-0.0025, 0]: [P] cells [(-1115, -711)]; det DP (Liouville) [1.895447e-04, 1.901288e-04], over the interval matrix [-0.004671746452293041, 0.005038088429068388]
+FAIL: j=9 piece 2 cell (-1115, -711) edge +: image angle [5.8188, 7.0500] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+FAIL: j=9 piece 2 cell (-1115, -711) edge -: image angle [5.6157, 7.2043] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+  piece  2 u [-0.01, -0.0075] v [0, 0.0025000000000000005]: [P] cells [(-1115, -711)]; det DP (Liouville) [1.894239e-04, 1.900077e-04], over the interval matrix [-0.004670852098382805, 0.005036953779972209]
+FAIL: j=9 piece 3 cell (-1115, -711) edge +: image angle [5.8188, 7.0500] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+FAIL: j=9 piece 3 cell (-1115, -711) edge -: image angle [5.6160, 7.2041] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+  piece  3 u [-0.01, -0.0075] v [0.0025000000000000005, 0.005]: [P] cells [(-1115, -711)]; det DP (Liouville) [1.893032e-04, 1.898866e-04], over the interval matrix [-0.004669957305878797, 0.0050358188674229365]
+FAIL: j=9 piece 4 cell (-1117, -711) edge +: image angle [5.8166, 7.0482] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 4 cell (-1117, -711) edge -: image angle [5.6132, 7.2027] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 4 cell (-1115, -711) edge +: image angle [5.8166, 7.0482] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+FAIL: j=9 piece 4 cell (-1115, -711) edge -: image angle [5.6132, 7.2027] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+  piece  4 u [-0.0075, -0.005] v [-0.005, -0.0025]: [P] cells [(-1117, -711), (-1115, -711)]; det DP (Liouville) [1.897211e-04, 1.903063e-04], over the interval matrix [-0.004672871865547962, 0.00503955175238785]
+FAIL: j=9 piece 5 cell (-1117, -711) edge +: image angle [5.8166, 7.0481] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 5 cell (-1117, -711) edge -: image angle [5.6135, 7.2025] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 5 cell (-1115, -711) edge +: image angle [5.8166, 7.0481] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+FAIL: j=9 piece 5 cell (-1115, -711) edge -: image angle [5.6135, 7.2025] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+  piece  5 u [-0.0075, -0.005] v [-0.0025, 0]: [P] cells [(-1117, -711), (-1115, -711)]; det DP (Liouville) [1.896000e-04, 1.901849e-04], over the interval matrix [-0.004671977640821584, 0.0050384166756766435]
+FAIL: j=9 piece 6 cell (-1117, -711) edge +: image angle [5.8167, 7.0481] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 6 cell (-1117, -711) edge -: image angle [5.6137, 7.2023] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 6 cell (-1115, -711) edge +: image angle [5.8167, 7.0481] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+FAIL: j=9 piece 6 cell (-1115, -711) edge -: image angle [5.6137, 7.2023] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+  piece  6 u [-0.0075, -0.005] v [0, 0.0025000000000000005]: [P] cells [(-1117, -711), (-1115, -711)]; det DP (Liouville) [1.894791e-04, 1.900636e-04], over the interval matrix [-0.004671082972849239, 0.00503728133095066]
+FAIL: j=9 piece 7 cell (-1117, -711) edge +: image angle [5.8167, 7.0480] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 7 cell (-1117, -711) edge -: image angle [5.6140, 7.2021] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 7 cell (-1115, -711) edge +: image angle [5.8167, 7.0480] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+FAIL: j=9 piece 7 cell (-1115, -711) edge -: image angle [5.6140, 7.2021] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg
+  piece  7 u [-0.0075, -0.005] v [0.0025000000000000005, 0.005]: [P] cells [(-1117, -711), (-1115, -711)]; det DP (Liouville) [1.893582e-04, 1.899424e-04], over the interval matrix [-0.004670187862173852, 0.0050361457186849645]
+FAIL: j=9 piece 8 cell (-1117, -711) edge +: image angle [5.8145, 7.0462] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 8 cell (-1117, -711) edge -: image angle [5.6113, 7.2007] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece  8 u [-0.005, -0.0024999999999999996] v [-0.005, -0.0025]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.897767e-04, 1.903626e-04], over the interval matrix [-0.00467310491750117, 0.005039882273795926]
+FAIL: j=9 piece 9 cell (-1117, -711) edge +: image angle [5.8146, 7.0462] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 9 cell (-1117, -711) edge -: image angle [5.6115, 7.2004] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece  9 u [-0.005, -0.0024999999999999996] v [-0.0025, 0]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.896555e-04, 1.902410e-04], over the interval matrix [-0.00467221037914009, 0.005038746500765523]
+FAIL: j=9 piece 10 cell (-1117, -711) edge +: image angle [5.8146, 7.0461] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 10 cell (-1117, -711) edge -: image angle [5.6117, 7.2002] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 10 u [-0.005, -0.0024999999999999996] v [0, 0.0025000000000000005]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.895343e-04, 1.901196e-04], over the interval matrix [-0.004671315396029635, 0.005037610458583974]
+FAIL: j=9 piece 11 cell (-1117, -711) edge +: image angle [5.8147, 7.0460] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 11 cell (-1117, -711) edge -: image angle [5.6120, 7.2000] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 11 u [-0.005, -0.0024999999999999996] v [0.0025000000000000005, 0.005]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.894132e-04, 1.899981e-04], over the interval matrix [-0.004670419968997697, 0.0050364741480057595]
+FAIL: j=9 piece 12 cell (-1117, -711) edge +: image angle [5.8125, 7.0443] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 12 cell (-1117, -711) edge -: image angle [5.6093, 7.1986] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 12 u [-0.0024999999999999996, 0] v [-0.005, -0.0025]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.898323e-04, 1.904190e-04], over the interval matrix [-0.004673339527843129, 0.00504021438326524]
+FAIL: j=9 piece 13 cell (-1117, -711) edge +: image angle [5.8116, 7.0452] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 13 cell (-1117, -711) edge -: image angle [5.6083, 7.1996] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 13 u [-0.0024999999999999996, 0] v [-0.0025, 0]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.897104e-04, 1.902977e-04], over the interval matrix [-0.004679941869900561, 0.005046520829817935]
+FAIL: j=9 piece 14 cell (-1117, -711) edge +: image angle [5.8116, 7.0451] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 14 cell (-1117, -711) edge -: image angle [5.6085, 7.1994] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 14 u [-0.0024999999999999996, 0] v [0, 0.0025000000000000005]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.895891e-04, 1.901760e-04], over the interval matrix [-0.00467904824676571, 0.005045383893044819]
+FAIL: j=9 piece 15 cell (-1117, -711) edge +: image angle [5.8126, 7.0441] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 15 cell (-1117, -711) edge -: image angle [5.6100, 7.1979] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 15 u [-0.0024999999999999996, 0] v [0.0025000000000000005, 0.005]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.894683e-04, 1.900539e-04], over the interval matrix [-0.004670653631157484, 0.005036804160071545]
+FAIL: j=9 piece 16 cell (-1117, -711) edge +: image angle [5.8104, 7.0423] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 16 cell (-1117, -711) edge -: image angle [5.6073, 7.1965] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 16 u [0, 0.0025000000000000005] v [-0.005, -0.0025]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.898880e-04, 1.904754e-04], over the interval matrix [-0.004673575704309152, 0.005040548088756924]
+FAIL: j=9 piece 17 cell (-1117, -711) edge +: image angle [5.8095, 7.0432] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 17 cell (-1117, -711) edge -: image angle [5.6063, 7.1976] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 17 u [0, 0.0025000000000000005] v [-0.0025, 0]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.897659e-04, 1.903539e-04], over the interval matrix [-0.004680187535551827, 0.005046857438484348]
+FAIL: j=9 piece 18 cell (-1117, -711) edge +: image angle [5.8096, 7.0431] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 18 cell (-1117, -711) edge -: image angle [5.6065, 7.1974] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 18 u [0, 0.0025000000000000005] v [0, 0.0025000000000000005]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.896443e-04, 1.902320e-04], over the interval matrix [-0.004679283226338787, 0.005045712780587325]
+FAIL: j=9 piece 19 cell (-1117, -711) edge +: image angle [5.8106, 7.0421] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 19 cell (-1117, -711) edge -: image angle [5.6080, 7.1959] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 19 u [0, 0.0025000000000000005] v [0.0025000000000000005, 0.005]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.895234e-04, 1.901098e-04], over the interval matrix [-0.0046708888564676865, 0.005037135762916006]
+FAIL: j=9 piece 20 cell (-1117, -711) edge +: image angle [5.8083, 7.0403] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 20 cell (-1117, -711) edge -: image angle [5.6053, 7.1945] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 20 u [0.0025000000000000005, 0.005000000000000001] v [-0.005, -0.0025]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.899436e-04, 1.905318e-04], over the interval matrix [-0.004673813454152381, 0.005040883397756241]
+FAIL: j=9 piece 21 cell (-1117, -711) edge +: image angle [5.8084, 7.0403] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 21 cell (-1117, -711) edge -: image angle [5.6055, 7.1942] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 21 u [0.0025000000000000005, 0.005000000000000001] v [-0.0025, 0]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.898218e-04, 1.904097e-04], over the interval matrix [-0.0046729179692030776, 0.005039745525539319]
+FAIL: j=9 piece 22 cell (-1117, -711) edge +: image angle [5.8084, 7.0402] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 22 cell (-1117, -711) edge -: image angle [5.6058, 7.1940] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 22 u [0.0025000000000000005, 0.005000000000000001] v [0, 0.0025000000000000005]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.897001e-04, 1.902876e-04], over the interval matrix [-0.004672022035007106, 0.005038607380777715]
+FAIL: j=9 piece 23 cell (-1117, -711) edge +: image angle [5.8085, 7.0401] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 23 cell (-1117, -711) edge -: image angle [5.6060, 7.1938] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 23 u [0.0025000000000000005, 0.005000000000000001] v [0.0025000000000000005, 0.005]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.895785e-04, 1.901656e-04], over the interval matrix [-0.004671125652609354, 0.005037468964441627]
+FAIL: j=9 piece 24 cell (-1117, -711) edge +: image angle [5.8063, 7.0384] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 24 cell (-1117, -711) edge -: image angle [5.6033, 7.1924] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 24 u [0.005000000000000001, 0.0075000000000000015] v [-0.005, -0.0025]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.899994e-04, 1.905883e-04], over the interval matrix [-0.00467405278565064, 0.005041220318765027]
+FAIL: j=9 piece 25 cell (-1117, -711) edge +: image angle [5.8063, 7.0383] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 25 cell (-1117, -711) edge -: image angle [5.6035, 7.1922] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 25 u [0.005000000000000001, 0.0075000000000000015] v [-0.0025, 0]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.898773e-04, 1.904659e-04], over the interval matrix [-0.00467315698324805, 0.005040081743374475]
+FAIL: j=9 piece 26 cell (-1117, -711) edge +: image angle [5.8064, 7.0382] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 26 cell (-1117, -711) edge -: image angle [5.6038, 7.1920] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 26 u [0.005000000000000001, 0.0075000000000000015] v [0, 0.0025000000000000005]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.897554e-04, 1.903437e-04], over the interval matrix [-0.004672260730176014, 0.005038942894384418]
+FAIL: j=9 piece 27 cell (-1117, -711) edge +: image angle [5.8064, 7.0382] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 27 cell (-1117, -711) edge -: image angle [5.6040, 7.1917] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 27 u [0.005000000000000001, 0.0075000000000000015] v [0.0025000000000000005, 0.005]: [P] cells [(-1117, -711)]; det DP (Liouville) [1.896336e-04, 1.902215e-04], over the interval matrix [-0.004671364027311137, 0.005037803772599436]
+FAIL: j=9 piece 28 cell (-1119, -711) edge +: image angle [5.8042, 7.0364] deg not in the interior of [+2.80463273049578232e+00, +1.05218699638161937e+01] (+ 10) deg
+FAIL: j=9 piece 28 cell (-1119, -711) edge -: image angle [5.6013, 7.1904] deg not in the interior of [+2.80463273049578232e+00, +1.05218699638161937e+01] (+ 10) deg
+FAIL: j=9 piece 28 cell (-1117, -711) edge +: image angle [5.8042, 7.0364] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 28 cell (-1117, -711) edge -: image angle [5.6013, 7.1904] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 28 u [0.0075000000000000015, 0.01] v [-0.005, -0.0025]: [P] cells [(-1119, -711), (-1117, -711)]; det DP (Liouville) [1.900551e-04, 1.906448e-04], over the interval matrix [-0.004674293706458388, 0.005041558859669171]
+FAIL: j=9 piece 29 cell (-1119, -711) edge +: image angle [5.8043, 7.0363] deg not in the interior of [+2.80463273049578232e+00, +1.05218699638161937e+01] (+ 10) deg
+FAIL: j=9 piece 29 cell (-1119, -711) edge -: image angle [5.6015, 7.1901] deg not in the interior of [+2.80463273049578232e+00, +1.05218699638161937e+01] (+ 10) deg
+FAIL: j=9 piece 29 cell (-1117, -711) edge +: image angle [5.8043, 7.0363] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 29 cell (-1117, -711) edge -: image angle [5.6015, 7.1901] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 29 u [0.0075000000000000015, 0.01] v [-0.0025, 0]: [P] cells [(-1119, -711), (-1117, -711)]; det DP (Liouville) [1.899329e-04, 1.905222e-04], over the interval matrix [-0.004673397585411576, 0.005040419579149802]
+FAIL: j=9 piece 30 cell (-1119, -711) edge +: image angle [5.8043, 7.0363] deg not in the interior of [+2.80463273049578232e+00, +1.05218699638161937e+01] (+ 10) deg
+FAIL: j=9 piece 30 cell (-1119, -711) edge -: image angle [5.6018, 7.1899] deg not in the interior of [+2.80463273049578232e+00, +1.05218699638161937e+01] (+ 10) deg
+FAIL: j=9 piece 30 cell (-1117, -711) edge +: image angle [5.8043, 7.0363] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 30 cell (-1117, -711) edge -: image angle [5.6018, 7.1899] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 30 u [0.0075000000000000015, 0.01] v [0, 0.0025000000000000005]: [P] cells [(-1119, -711), (-1117, -711)]; det DP (Liouville) [1.898108e-04, 1.903998e-04], over the interval matrix [-0.004672501012706137, 0.005039280024408871]
+FAIL: j=9 piece 31 cell (-1119, -711) edge +: image angle [5.8044, 7.0362] deg not in the interior of [+2.80463273049578232e+00, +1.05218699638161937e+01] (+ 10) deg
+FAIL: j=9 piece 31 cell (-1119, -711) edge -: image angle [5.6020, 7.1897] deg not in the interior of [+2.80463273049578232e+00, +1.05218699638161937e+01] (+ 10) deg
+FAIL: j=9 piece 31 cell (-1117, -711) edge +: image angle [5.8044, 7.0362] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+FAIL: j=9 piece 31 cell (-1117, -711) edge -: image angle [5.6020, 7.1897] deg not in the interior of [+2.79764207835231149e+00, +1.05148793116727486e+01] (+ 10) deg
+  piece 31 u [0.0075000000000000015, 0.01] v [0.0025000000000000005, 0.005]: [P] cells [(-1119, -711), (-1117, -711)]; det DP (Liouville) [1.896888e-04, 1.902774e-04], over the interval matrix [-0.004671603988472578, 0.005038140195511159]
+  j=9: 40 (piece, cell) pairs; worst angular margin of the image edge lines inside the cones: -7.2149 deg
+
+d_statement/out/dcert_alt_c10.json: j = 10 (leaf of h11), engine alt, alpha 0.01, H 0.005, r_h 2.351014865157538e-11
+  alpha - r_h - kappa (H + r_h) in [4.9999999530e-03, 4.9999999530e-03]
+  pieces Q: 8 x 4 grid with shared endpoints covering [-alpha, alpha] x [-H, H]: True
+FAIL: j=10 piece 0 cell (-1095, -709) edge +: image angle [6.0088, 7.1469] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 0 cell (-1095, -709) edge -: image angle [5.8129, 7.2945] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece  0 u [-0.01, -0.0075] v [-0.005, -0.0025]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.871173e-04, 1.876565e-04], over the interval matrix [-0.004319096040755949, 0.004681625245595067]
+FAIL: j=10 piece 1 cell (-1095, -709) edge +: image angle [6.0088, 7.1468] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 1 cell (-1095, -709) edge -: image angle [5.8131, 7.2943] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece  1 u [-0.01, -0.0075] v [-0.0025, 0]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.870082e-04, 1.875471e-04], over the interval matrix [-0.004318226397579894, 0.004680538707861864]
+FAIL: j=10 piece 2 cell (-1095, -709) edge +: image angle [6.0089, 7.1468] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 2 cell (-1095, -709) edge -: image angle [5.8133, 7.2941] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece  2 u [-0.01, -0.0075] v [0, 0.0025000000000000005]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.868991e-04, 1.874377e-04], over the interval matrix [-0.004317356388234439, 0.004679451956279446]
+FAIL: j=10 piece 3 cell (-1095, -709) edge +: image angle [6.0089, 7.1467] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 3 cell (-1095, -709) edge -: image angle [5.8136, 7.2939] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece  3 u [-0.01, -0.0075] v [0.0025000000000000005, 0.005]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.867901e-04, 1.873285e-04], over the interval matrix [-0.004316486013389242, 0.004678364991457046]
+FAIL: j=10 piece 4 cell (-1095, -709) edge +: image angle [6.0067, 7.1449] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 4 cell (-1095, -709) edge -: image angle [5.8109, 7.2924] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece  4 u [-0.0075, -0.005] v [-0.005, -0.0025]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.871733e-04, 1.877132e-04], over the interval matrix [-0.004319058786610264, 0.004681688223286767]
+FAIL: j=10 piece 5 cell (-1095, -709) edge +: image angle [6.0067, 7.1448] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 5 cell (-1095, -709) edge -: image angle [5.8111, 7.2922] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece  5 u [-0.0075, -0.005] v [-0.0025, 0]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.870640e-04, 1.876036e-04], over the interval matrix [-0.00431818893056618, 0.004680601135684387]
+FAIL: j=10 piece 6 cell (-1095, -709) edge +: image angle [6.0068, 7.1447] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 6 cell (-1095, -709) edge -: image angle [5.8113, 7.2920] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece  6 u [-0.0075, -0.005] v [0, 0.0025000000000000005]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.869548e-04, 1.874941e-04], over the interval matrix [-0.0043173187071255115, 0.004679513833304866]
+FAIL: j=10 piece 7 cell (-1095, -709) edge +: image angle [6.0068, 7.1447] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 7 cell (-1095, -709) edge -: image angle [5.8115, 7.2918] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece  7 u [-0.0075, -0.005] v [0.0025000000000000005, 0.005]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.868457e-04, 1.873847e-04], over the interval matrix [-0.004316448116984423, 0.004678426316780809]
+FAIL: j=10 piece 8 cell (-1095, -709) edge +: image angle [6.0046, 7.1428] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 8 cell (-1095, -709) edge -: image angle [5.8088, 7.2903] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece  8 u [-0.005, -0.0024999999999999996] v [-0.005, -0.0025]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.872294e-04, 1.877699e-04], over the interval matrix [-0.004319022614132806, 0.004681752306095799]
+FAIL: j=10 piece 9 cell (-1095, -709) edge +: image angle [6.0047, 7.1428] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 9 cell (-1095, -709) edge -: image angle [5.8091, 7.2901] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece  9 u [-0.005, -0.0024999999999999996] v [-0.0025, 0]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.871200e-04, 1.876602e-04], over the interval matrix [-0.004318152544592724, 0.004680664667372353]
+FAIL: j=10 piece 10 cell (-1095, -709) edge +: image angle [6.0047, 7.1427] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 10 cell (-1095, -709) edge -: image angle [5.8093, 7.2899] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 10 u [-0.005, -0.0024999999999999996] v [0, 0.0025000000000000005]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.870106e-04, 1.875505e-04], over the interval matrix [-0.004317282106465897, 0.004679576812979758]
+FAIL: j=10 piece 11 cell (-1095, -709) edge +: image angle [6.0048, 7.1426] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 11 cell (-1095, -709) edge -: image angle [5.8095, 7.2896] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 11 u [-0.005, -0.0024999999999999996] v [0.0025000000000000005, 0.005]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.869013e-04, 1.874409e-04], over the interval matrix [-0.004316411300358425, 0.004678488743465298]
+FAIL: j=10 piece 12 cell (-1095, -709) edge +: image angle [6.0025, 7.1408] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 12 cell (-1095, -709) edge -: image angle [5.8068, 7.2882] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 12 u [-0.0024999999999999996, 0] v [-0.005, -0.0025]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.872855e-04, 1.878267e-04], over the interval matrix [-0.004318987530134655, 0.004681817501025698]
+FAIL: j=10 piece 13 cell (-1095, -709) edge +: image angle [6.0017, 7.1416] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 13 cell (-1095, -709) edge -: image angle [5.8059, 7.2892] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 13 u [-0.0024999999999999996, 0] v [-0.0025, 0]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.871754e-04, 1.877172e-04], over the interval matrix [-0.004325195868541493, 0.004687759663118546]
+FAIL: j=10 piece 14 cell (-1095, -709) edge +: image angle [6.0018, 7.1416] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 14 cell (-1095, -709) edge -: image angle [5.8061, 7.2889] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 14 u [-0.0024999999999999996, 0] v [0, 0.0025000000000000005]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.870659e-04, 1.876073e-04], over the interval matrix [-0.00432432695162005, 0.004686670801060194]
+FAIL: j=10 piece 15 cell (-1095, -709) edge +: image angle [6.0027, 7.1406] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 15 cell (-1095, -709) edge -: image angle [5.8075, 7.2875] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 15 u [-0.0024999999999999996, 0] v [0.0025000000000000005, 0.005]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.869568e-04, 1.874971e-04], over the interval matrix [-0.004316375570306563, 0.004678552278488152]
+FAIL: j=10 piece 16 cell (-1095, -709) edge +: image angle [6.0004, 7.1388] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 16 cell (-1095, -709) edge -: image angle [5.8048, 7.2860] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 16 u [0, 0.0025000000000000005] v [-0.005, -0.0025]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.873416e-04, 1.878834e-04], over the interval matrix [-0.004318953541343568, 0.004681883814994792]
+FAIL: j=10 piece 17 cell (-1095, -709) edge +: image angle [5.9996, 7.1396] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 17 cell (-1095, -709) edge -: image angle [5.8039, 7.2870] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 17 u [0, 0.0025000000000000005] v [-0.0025, 0]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.872314e-04, 1.877738e-04], over the interval matrix [-0.004325170837272935, 0.004687828402081429]
+FAIL: j=10 piece 18 cell (-1095, -709) edge +: image angle [5.9997, 7.1395] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 18 cell (-1095, -709) edge -: image angle [5.8041, 7.2868] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 18 u [0, 0.0025000000000000005] v [0, 0.0025000000000000005]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.871217e-04, 1.876637e-04], over the interval matrix [-0.004324292334962843, 0.004686732587477926]
+FAIL: j=10 piece 19 cell (-1095, -709) edge +: image angle [6.0006, 7.1386] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 19 cell (-1095, -709) edge -: image angle [5.8055, 7.2854] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 19 u [0, 0.0025000000000000005] v [0.0025000000000000005, 0.005]: [P] cells [(-1095, -709)]; det DP (Liouville) [1.870125e-04, 1.875534e-04], over the interval matrix [-0.004316340933688628, 0.004678616928899121]
+FAIL: j=10 piece 20 cell (-1097, -709) edge +: image angle [5.9984, 7.1367] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 20 cell (-1097, -709) edge -: image angle [5.8028, 7.2839] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 20 cell (-1095, -709) edge +: image angle [5.9984, 7.1367] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 20 cell (-1095, -709) edge -: image angle [5.8028, 7.2839] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 20 u [0.0025000000000000005, 0.005000000000000001] v [-0.005, -0.0025]: [P] cells [(-1097, -709), (-1095, -709)]; det DP (Liouville) [1.873978e-04, 1.879402e-04], over the interval matrix [-0.004318920654510144, 0.0046819512549522435]
+FAIL: j=10 piece 21 cell (-1097, -709) edge +: image angle [5.9984, 7.1367] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 21 cell (-1097, -709) edge -: image angle [5.8030, 7.2837] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 21 cell (-1095, -709) edge +: image angle [5.9984, 7.1367] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 21 cell (-1095, -709) edge -: image angle [5.8030, 7.2837] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 21 u [0.0025000000000000005, 0.005000000000000001] v [-0.0025, 0]: [P] cells [(-1097, -709), (-1095, -709)]; det DP (Liouville) [1.872878e-04, 1.878300e-04], over the interval matrix [-0.0043180499408422834, 0.004680861955462218]
+FAIL: j=10 piece 22 cell (-1097, -709) edge +: image angle [5.9985, 7.1366] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 22 cell (-1097, -709) edge -: image angle [5.8033, 7.2835] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 22 cell (-1095, -709) edge +: image angle [5.9985, 7.1366] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 22 cell (-1095, -709) edge -: image angle [5.8033, 7.2835] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 22 u [0.0025000000000000005, 0.005000000000000001] v [0, 0.0025000000000000005]: [P] cells [(-1097, -709), (-1095, -709)]; det DP (Liouville) [1.871779e-04, 1.877198e-04], over the interval matrix [-0.004317178854866183, 0.004679772437486379]
+FAIL: j=10 piece 23 cell (-1097, -709) edge +: image angle [5.9985, 7.1365] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 23 cell (-1097, -709) edge -: image angle [5.8035, 7.2833] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 23 cell (-1095, -709) edge +: image angle [5.9985, 7.1365] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 23 cell (-1095, -709) edge -: image angle [5.8035, 7.2833] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 23 u [0.0025000000000000005, 0.005000000000000001] v [0.0025000000000000005, 0.005]: [P] cells [(-1097, -709), (-1095, -709)]; det DP (Liouville) [1.870681e-04, 1.876097e-04], over the interval matrix [-0.004316307397121438, 0.004678682701504344]
+FAIL: j=10 piece 24 cell (-1097, -709) edge +: image angle [5.9963, 7.1347] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 24 cell (-1097, -709) edge -: image angle [5.8008, 7.2818] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 24 cell (-1095, -709) edge +: image angle [5.9963, 7.1347] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 24 cell (-1095, -709) edge -: image angle [5.8008, 7.2818] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 24 u [0.005000000000000001, 0.0075000000000000015] v [-0.005, -0.0025]: [P] cells [(-1097, -709), (-1095, -709)]; det DP (Liouville) [1.874539e-04, 1.879970e-04], over the interval matrix [-0.004318888876567117, 0.004682019828021439]
+FAIL: j=10 piece 25 cell (-1097, -709) edge +: image angle [5.9964, 7.1346] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 25 cell (-1097, -709) edge -: image angle [5.8010, 7.2816] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 25 cell (-1095, -709) edge +: image angle [5.9964, 7.1346] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 25 cell (-1095, -709) edge -: image angle [5.8010, 7.2816] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 25 u [0.005000000000000001, 0.0075000000000000015] v [-0.0025, 0]: [P] cells [(-1097, -709), (-1095, -709)]; det DP (Liouville) [1.873438e-04, 1.878866e-04], over the interval matrix [-0.004318017946952163, 0.004680929972445708]
+FAIL: j=10 piece 26 cell (-1097, -709) edge +: image angle [5.9964, 7.1346] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 26 cell (-1097, -709) edge -: image angle [5.8013, 7.2814] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 26 cell (-1095, -709) edge +: image angle [5.9964, 7.1346] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 26 cell (-1095, -709) edge -: image angle [5.8013, 7.2814] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 26 u [0.005000000000000001, 0.0075000000000000015] v [0, 0.0025000000000000005]: [P] cells [(-1097, -709), (-1095, -709)]; det DP (Liouville) [1.872337e-04, 1.877763e-04], over the interval matrix [-0.004317146643748798, 0.004679839897406446]
+FAIL: j=10 piece 27 cell (-1097, -709) edge +: image angle [5.9965, 7.1345] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 27 cell (-1097, -709) edge -: image angle [5.8015, 7.2812] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 27 cell (-1095, -709) edge +: image angle [5.9965, 7.1345] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+FAIL: j=10 piece 27 cell (-1095, -709) edge -: image angle [5.8015, 7.2812] deg not in the interior of [+3.23486787285666466e+00, +1.03302271627741042e+01] (+ 10) deg
+  piece 27 u [0.005000000000000001, 0.0075000000000000015] v [0.0025000000000000005, 0.005]: [P] cells [(-1097, -709), (-1095, -709)]; det DP (Liouville) [1.871237e-04, 1.876660e-04], over the interval matrix [-0.004316274967597011, 0.0046787496034835785]
+FAIL: j=10 piece 28 cell (-1097, -709) edge +: image angle [5.9899, 7.1371] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 28 cell (-1097, -709) edge -: image angle [5.7929, 7.2857] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+  piece 28 u [0.0075000000000000015, 0.01] v [-0.005, -0.0025]: [P] cells [(-1097, -709)]; det DP (Liouville) [1.875101e-04, 1.880539e-04], over the interval matrix [-0.0043529756822406895, 0.004716149265468428]
+FAIL: j=10 piece 29 cell (-1097, -709) edge +: image angle [5.9899, 7.1370] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 29 cell (-1097, -709) edge -: image angle [5.7931, 7.2855] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+  piece 29 u [0.0075000000000000015, 0.01] v [-0.0025, 0]: [P] cells [(-1097, -709)]; det DP (Liouville) [1.873998e-04, 1.879433e-04], over the interval matrix [-0.004352097185949838, 0.0047150514911255825]
+FAIL: j=10 piece 30 cell (-1097, -709) edge +: image angle [5.9900, 7.1370] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 30 cell (-1097, -709) edge -: image angle [5.7934, 7.2853] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+  piece 30 u [0.0075000000000000015, 0.01] v [0, 0.0025000000000000005]: [P] cells [(-1097, -709)]; det DP (Liouville) [1.872896e-04, 1.878328e-04], over the interval matrix [-0.004351218310886917, 0.004713953492474221]
+FAIL: j=10 piece 31 cell (-1097, -709) edge +: image angle [5.9901, 7.1369] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+FAIL: j=10 piece 31 cell (-1097, -709) edge -: image angle [5.7936, 7.2851] deg not in the interior of [+3.15838257021136704e+00, +1.03667407854078775e+01] (+ 10) deg
+  piece 31 u [0.0075000000000000015, 0.01] v [0.0025000000000000005, 0.005]: [P] cells [(-1097, -709)]; det DP (Liouville) [1.871794e-04, 1.877223e-04], over the interval matrix [-0.004350339057738822, 0.004712855270141564]
+  j=10: 40 (piece, cell) pairs; worst angular margin of the image edge lines inside the cones: -7.4341 deg
+
+d_statement/out/dcert_alt_c11.json: j = 11 (leaf of h12), engine alt, alpha 0.01, H 0.005, r_h 2.725469126042505e-11
+  alpha - r_h - kappa (H + r_h) in [4.9999999455e-03, 4.9999999455e-03]
+  pieces Q: 8 x 4 grid with shared endpoints covering [-alpha, alpha] x [-H, H]: True
+FAIL: j=11 piece 0 cell (-1071, -707) edge +: image angle [6.1934, 7.2802] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 0 cell (-1071, -707) edge -: image angle [5.9975, 7.4289] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 0 cell (-1071, -705) edge +: image angle [6.1934, 7.2802] deg not in the interior of [+3.82629412078702336e+00, +9.87692067391358641e+00] (+ 10) deg
+FAIL: j=11 piece 0 cell (-1071, -705) edge -: image angle [5.9975, 7.4289] deg not in the interior of [+3.82629412078702336e+00, +9.87692067391358641e+00] (+ 10) deg
+  piece  0 u [-0.01, -0.0075] v [-0.005, -0.0025]: [P] cells [(-1071, -707), (-1071, -705)]; det DP (Liouville) [1.841729e-04, 1.846689e-04], over the interval matrix [-0.00414831329002302, 0.004506360691475392]
+FAIL: j=11 piece 1 cell (-1071, -707) edge +: image angle [6.1935, 7.2801] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 1 cell (-1071, -707) edge -: image angle [5.9978, 7.4287] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 1 cell (-1071, -705) edge +: image angle [6.1935, 7.2801] deg not in the interior of [+3.82629412078702336e+00, +9.87692067391358641e+00] (+ 10) deg
+FAIL: j=11 piece 1 cell (-1071, -705) edge -: image angle [5.9978, 7.4287] deg not in the interior of [+3.82629412078702336e+00, +9.87692067391358641e+00] (+ 10) deg
+  piece  1 u [-0.01, -0.0075] v [-0.0025, 0]: [P] cells [(-1071, -707), (-1071, -705)]; det DP (Liouville) [1.840750e-04, 1.845707e-04], over the interval matrix [-0.004147274795443523, 0.0045051274663311935]
+FAIL: j=11 piece 2 cell (-1071, -707) edge +: image angle [6.1936, 7.2800] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 2 cell (-1071, -707) edge -: image angle [5.9980, 7.4284] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 2 cell (-1071, -705) edge +: image angle [6.1936, 7.2800] deg not in the interior of [+3.82629412078702336e+00, +9.87692067391358641e+00] (+ 10) deg
+FAIL: j=11 piece 2 cell (-1071, -705) edge -: image angle [5.9980, 7.4284] deg not in the interior of [+3.82629412078702336e+00, +9.87692067391358641e+00] (+ 10) deg
+  piece  2 u [-0.01, -0.0075] v [0, 0.0025000000000000005]: [P] cells [(-1071, -707), (-1071, -705)]; det DP (Liouville) [1.839772e-04, 1.844727e-04], over the interval matrix [-0.004146236057212649, 0.00450389413056787]
+FAIL: j=11 piece 3 cell (-1071, -707) edge +: image angle [6.1937, 7.2799] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 3 cell (-1071, -707) edge -: image angle [5.9983, 7.4282] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 3 cell (-1071, -705) edge +: image angle [6.1937, 7.2799] deg not in the interior of [+3.82629412078702336e+00, +9.87692067391358641e+00] (+ 10) deg
+FAIL: j=11 piece 3 cell (-1071, -705) edge -: image angle [5.9983, 7.4282] deg not in the interior of [+3.82629412078702336e+00, +9.87692067391358641e+00] (+ 10) deg
+  piece  3 u [-0.01, -0.0075] v [0.0025000000000000005, 0.005]: [P] cells [(-1071, -707), (-1071, -705)]; det DP (Liouville) [1.838794e-04, 1.843747e-04], over the interval matrix [-0.004145197076010104, 0.004502660684812088]
+FAIL: j=11 piece 4 cell (-1071, -707) edge +: image angle [6.1912, 7.2781] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 4 cell (-1071, -707) edge -: image angle [5.9954, 7.4268] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+  piece  4 u [-0.0075, -0.005] v [-0.005, -0.0025]: [P] cells [(-1071, -707)]; det DP (Liouville) [1.842296e-04, 1.847262e-04], over the interval matrix [-0.004148646859835209, 0.004506798104807669]
+FAIL: j=11 piece 5 cell (-1071, -707) edge +: image angle [6.1913, 7.2781] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 5 cell (-1071, -707) edge -: image angle [5.9957, 7.4266] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+  piece  5 u [-0.0075, -0.005] v [-0.0025, 0]: [P] cells [(-1071, -707)]; det DP (Liouville) [1.841316e-04, 1.846279e-04], over the interval matrix [-0.004147608029047123, 0.0045055642459048695]
+FAIL: j=11 piece 6 cell (-1071, -707) edge +: image angle [6.1914, 7.2780] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 6 cell (-1071, -707) edge -: image angle [5.9959, 7.4263] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+  piece  6 u [-0.0075, -0.005] v [0, 0.0025000000000000005]: [P] cells [(-1071, -707)]; det DP (Liouville) [1.840336e-04, 1.845297e-04], over the interval matrix [-0.004146568953677904, 0.004504330275699936]
+FAIL: j=11 piece 7 cell (-1071, -707) edge +: image angle [6.1915, 7.2779] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 7 cell (-1071, -707) edge -: image angle [5.9962, 7.4261] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+  piece  7 u [-0.0075, -0.005] v [0.0025000000000000005, 0.005]: [P] cells [(-1071, -707)]; det DP (Liouville) [1.839357e-04, 1.844315e-04], over the interval matrix [-0.0041455296342721715, 0.004503096194684558]
+FAIL: j=11 piece 8 cell (-1071, -707) edge +: image angle [6.1871, 7.2782] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 8 cell (-1071, -707) edge -: image angle [5.9908, 7.4273] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+  piece  8 u [-0.005, -0.0024999999999999996] v [-0.005, -0.0025]: [P] cells [(-1071, -707)]; det DP (Liouville) [1.842864e-04, 1.847835e-04], over the interval matrix [-0.004165182990496258, 0.004523440600055273]
+FAIL: j=11 piece 9 cell (-1071, -707) edge +: image angle [6.1872, 7.2781] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 9 cell (-1071, -707) edge -: image angle [5.9910, 7.4271] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+  piece  9 u [-0.005, -0.0024999999999999996] v [-0.0025, 0]: [P] cells [(-1071, -707)]; det DP (Liouville) [1.841882e-04, 1.846851e-04], over the interval matrix [-0.00416416077465262, 0.004522222998176895]
+FAIL: j=11 piece 10 cell (-1071, -707) edge +: image angle [6.1872, 7.2780] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 10 cell (-1071, -707) edge -: image angle [5.9913, 7.4268] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+  piece 10 u [-0.005, -0.0024999999999999996] v [0, 0.0025000000000000005]: [P] cells [(-1071, -707)]; det DP (Liouville) [1.840901e-04, 1.845867e-04], over the interval matrix [-0.0041631383061652705, 0.004521005277191126]
+FAIL: j=11 piece 11 cell (-1071, -707) edge +: image angle [6.1873, 7.2779] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 11 cell (-1071, -707) edge -: image angle [5.9915, 7.4266] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+  piece 11 u [-0.005, -0.0024999999999999996] v [0.0025000000000000005, 0.005]: [P] cells [(-1071, -707)]; det DP (Liouville) [1.839920e-04, 1.844884e-04], over the interval matrix [-0.004162115585697068, 0.004519787437708672]
+FAIL: j=11 piece 12 cell (-1073, -707) edge +: image angle [6.1849, 7.2761] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 12 cell (-1073, -707) edge -: image angle [5.9886, 7.4252] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 12 cell (-1071, -707) edge +: image angle [6.1849, 7.2761] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 12 cell (-1071, -707) edge -: image angle [5.9886, 7.4252] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+  piece 12 u [-0.0024999999999999996, 0] v [-0.005, -0.0025]: [P] cells [(-1073, -707), (-1071, -707)]; det DP (Liouville) [1.843432e-04, 1.848409e-04], over the interval matrix [-0.0041655765538735345, 0.0045239378695180466]
+FAIL: j=11 piece 13 cell (-1073, -707) edge +: image angle [6.1841, 7.2769] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 13 cell (-1073, -707) edge -: image angle [5.9878, 7.4261] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 13 cell (-1071, -707) edge +: image angle [6.1841, 7.2769] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 13 cell (-1071, -707) edge -: image angle [5.9878, 7.4261] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+  piece 13 u [-0.0024999999999999996, 0] v [-0.0025, 0]: [P] cells [(-1073, -707), (-1071, -707)]; det DP (Liouville) [1.842444e-04, 1.847427e-04], over the interval matrix [-0.00417125847990904, 0.00452938264948638]
+FAIL: j=11 piece 14 cell (-1073, -707) edge +: image angle [6.1842, 7.2768] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 14 cell (-1073, -707) edge -: image angle [5.9880, 7.4259] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 14 cell (-1071, -707) edge +: image angle [6.1842, 7.2768] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 14 cell (-1071, -707) edge -: image angle [5.9880, 7.4259] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+  piece 14 u [-0.0024999999999999996, 0] v [0, 0.0025000000000000005]: [P] cells [(-1073, -707), (-1071, -707)]; det DP (Liouville) [1.841462e-04, 1.846442e-04], over the interval matrix [-0.004170235259186528, 0.004528161368729217]
+FAIL: j=11 piece 15 cell (-1073, -707) edge +: image angle [6.1851, 7.2759] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 15 cell (-1073, -707) edge -: image angle [5.9894, 7.4245] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 15 cell (-1071, -707) edge +: image angle [6.1851, 7.2759] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+FAIL: j=11 piece 15 cell (-1071, -707) edge -: image angle [5.9894, 7.4245] deg not in the interior of [+3.82645108102051523e+00, +9.88445278589218823e+00] (+ 10) deg
+  piece 15 u [-0.0024999999999999996, 0] v [0.0025000000000000005, 0.005]: [P] cells [(-1073, -707), (-1071, -707)]; det DP (Liouville) [1.840483e-04, 1.845453e-04], over the interval matrix [-0.004162508112439345, 0.004520282775368978]
+FAIL: j=11 piece 16 cell (-1073, -707) edge +: image angle [6.1827, 7.2741] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 16 cell (-1073, -707) edge -: image angle [5.9865, 7.4231] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 16 u [0, 0.0025000000000000005] v [-0.005, -0.0025]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.844000e-04, 1.848983e-04], over the interval matrix [-0.004165972702344589, 0.0045244377363649335]
+FAIL: j=11 piece 17 cell (-1073, -707) edge +: image angle [6.1820, 7.2749] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 17 cell (-1073, -707) edge -: image angle [5.9856, 7.4241] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 17 u [0, 0.0025000000000000005] v [-0.0025, 0]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.843011e-04, 1.847999e-04], over the interval matrix [-0.004171657956914154, 0.004529880040448853]
+FAIL: j=11 piece 18 cell (-1073, -707) edge +: image angle [6.1820, 7.2748] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 18 cell (-1073, -707) edge -: image angle [5.9859, 7.4238] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 18 u [0, 0.0025000000000000005] v [0, 0.0025000000000000005]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.842026e-04, 1.847012e-04], over the interval matrix [-0.004170629307956447, 0.004528655754973077]
+FAIL: j=11 piece 19 cell (-1073, -707) edge +: image angle [6.1830, 7.2739] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 19 cell (-1073, -707) edge -: image angle [5.9872, 7.4224] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 19 u [0, 0.0025000000000000005] v [0.0025000000000000005, 0.005]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.841047e-04, 1.846022e-04], over the interval matrix [-0.004162900375045658, 0.00452077786542715]
+FAIL: j=11 piece 20 cell (-1073, -707) edge +: image angle [6.1805, 7.2721] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 20 cell (-1073, -707) edge -: image angle [5.9844, 7.4210] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 20 u [0.0025000000000000005, 0.005000000000000001] v [-0.005, -0.0025]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.844568e-04, 1.849557e-04], over the interval matrix [-0.004166373379243554, 0.004524942140132354]
+FAIL: j=11 piece 21 cell (-1073, -707) edge +: image angle [6.1806, 7.2720] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 21 cell (-1073, -707) edge -: image angle [5.9846, 7.4208] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 21 u [0.0025000000000000005, 0.005000000000000001] v [-0.0025, 0]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.843581e-04, 1.848568e-04], over the interval matrix [-0.004165348296316235, 0.004523720777424106]
+FAIL: j=11 piece 22 cell (-1073, -707) edge +: image angle [6.1807, 7.2719] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 22 cell (-1073, -707) edge -: image angle [5.9849, 7.4206] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 22 u [0.0025000000000000005, 0.005000000000000001] v [0, 0.0025000000000000005]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.842596e-04, 1.847579e-04], over the interval matrix [-0.004164322958663813, 0.004522499294275062]
+FAIL: j=11 piece 23 cell (-1073, -707) edge +: image angle [6.1808, 7.2718] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 23 cell (-1073, -707) edge -: image angle [5.9851, 7.4204] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 23 u [0.0025000000000000005, 0.005000000000000001] v [0.0025000000000000005, 0.005]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.841610e-04, 1.846592e-04], over the interval matrix [-0.004163297367026447, 0.004521277691371589]
+FAIL: j=11 piece 24 cell (-1073, -707) edge +: image angle [6.1783, 7.2701] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 24 cell (-1073, -707) edge -: image angle [5.9822, 7.4190] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 24 u [0.005000000000000001, 0.0075000000000000015] v [-0.005, -0.0025]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.845136e-04, 1.850131e-04], over the interval matrix [-0.00416677380709346, 0.004525446313258102]
+FAIL: j=11 piece 25 cell (-1073, -707) edge +: image angle [6.1784, 7.2700] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 25 cell (-1073, -707) edge -: image angle [5.9825, 7.4187] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 25 u [0.005000000000000001, 0.0075000000000000015] v [-0.0025, 0]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.844148e-04, 1.849140e-04], over the interval matrix [-0.004165748374343026, 0.004524224300527929]
+FAIL: j=11 piece 26 cell (-1073, -707) edge +: image angle [6.1785, 7.2699] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 26 cell (-1073, -707) edge -: image angle [5.9827, 7.4185] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 26 u [0.005000000000000001, 0.0075000000000000015] v [0, 0.0025000000000000005]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.843161e-04, 1.848150e-04], over the interval matrix [-0.004164722685959549, 0.004523002166696849]
+FAIL: j=11 piece 27 cell (-1073, -707) edge +: image angle [6.1786, 7.2698] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 27 cell (-1073, -707) edge -: image angle [5.9830, 7.4183] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 27 u [0.005000000000000001, 0.0075000000000000015] v [0.0025000000000000005, 0.005]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.842174e-04, 1.847161e-04], over the interval matrix [-0.004163696742512851, 0.004521779912284751]
+FAIL: j=11 piece 28 cell (-1073, -707) edge +: image angle [6.1762, 7.2681] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 28 cell (-1073, -707) edge -: image angle [5.9801, 7.4169] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 28 u [0.0075000000000000015, 0.01] v [-0.005, -0.0025]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.845705e-04, 1.850705e-04], over the interval matrix [-0.004167173992314893, 0.004525950262335238]
+FAIL: j=11 piece 29 cell (-1073, -707) edge +: image angle [6.1763, 7.2680] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 29 cell (-1073, -707) edge -: image angle [5.9803, 7.4166] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 29 u [0.0075000000000000015, 0.01] v [-0.0025, 0]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.844715e-04, 1.849713e-04], over the interval matrix [-0.004166148209109072, 0.00452472759842476]
+FAIL: j=11 piece 30 cell (-1073, -707) edge +: image angle [6.1763, 7.2679] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 30 cell (-1073, -707) edge -: image angle [5.9806, 7.4164] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 30 u [0.0075000000000000015, 0.01] v [0, 0.0025000000000000005]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.843726e-04, 1.848722e-04], over the interval matrix [-0.004165122169270785, 0.004523504812665419]
+FAIL: j=11 piece 31 cell (-1073, -707) edge +: image angle [6.1764, 7.2678] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+FAIL: j=11 piece 31 cell (-1073, -707) edge -: image angle [5.9808, 7.4162] deg not in the interior of [+3.78342139928489729e+00, +9.87978429497701072e+00] (+ 10) deg
+  piece 31 u [0.0075000000000000015, 0.01] v [0.0025000000000000005, 0.005]: [P] cells [(-1073, -707)]; det DP (Liouville) [1.842738e-04, 1.847731e-04], over the interval matrix [-0.004164095873373436, 0.004522281905579212]
+  j=11: 40 (piece, cell) pairs; worst angular margin of the image edge lines inside the cones: -7.8387 deg
+NOT CERTIFIED: first failure at j=9 piece 0 cell (-1115, -711) edge +: image angle [5.8187, 7.0502] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg

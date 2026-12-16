@@ -1,0 +1,7 @@
+/.lake
+/certificates/tucker_data/
+/certificates/venv/
+/certificates/*/out/
+/certificates/*/build/
+/certificates/h0/a2cert/build/
+__pycache__/

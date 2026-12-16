@@ -1,0 +1,3 @@
+params d_statement/dcert_params.txt engine alt stage d 11 1e-2 5e-3 d_statement/out/dcert_alt_chain11.txt  cells 7259
+d_statement/out/dcert_alt_chain11.txt: 600 boxes; first box in {u<-alpha,|v|<H}: 486, in {u>alpha,|v|<H}: 0; boxes meeting the slab: 379, max |v| there 0.003266767499432487, of them not in |v|<H: 0
+CERTIFIED

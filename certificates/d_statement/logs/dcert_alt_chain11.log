@@ -1,0 +1,4 @@
+params d_statement/dcert_params.txt engine alt stage chain 11 600 1e-4 1e-7 L d_statement/out/dcert_alt_chain11.txt  cells 7259
+chain intervals: 600, shared endpoints, cover [s_lo, s_hi]: 1
+chain j=11: 600 boxes, widest final box 0.00045051822516306572
+CERTIFIED

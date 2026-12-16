@@ -1,0 +1,13 @@
+params d_statement/dcert_params.txt engine main stage gl 1e-3  cells 7259
+EXCEPTION: PoincareMap error: possible nontransversal return to the section 
+
+The set:{[-13.7892, 13.7459],[-42.3546, 42.2621],[-30.3768, 33.2795]}
+The set before problem:{[-13.7892, 13.7459],[-42.3546, 42.2621],[-30.3768, 33.2795]}
+Computed enclosure on the set: {[-15.7753, 15.7323],[-40.3666, 40.2813],[-27.21, 30.1209]}
+Vector field on enclosure: {[-560.988, 560.565],[-955.859, 956.035],[-715.771, 709.354]}
+Section value on the enclosure: [-54.21, 3.12086]
+Section gradient on the enclosure: {[0, 0],[0, 0],[1, 1]}
+Inner product of vector field and section gradient: [-715.771, 709.354]
+
+FAIL: exception (Gamma_L)
+NOT CERTIFIED: first failure at exception (Gamma_L)

@@ -1,0 +1,11 @@
+engine alt delta 1/100 kappa*delta 1/200 n 8 T 0.34 ZMAX 7 VMIN 1541
+  face 1 piece (0,0) FAIL Z V(T) [1653.25495,1653.74214]
+  face 1 piece (0,1) FAIL Z V(T) [1652.96465,1653.44769]
+  face 1 piece (0,2) FAIL Z V(T) [1652.67438,1653.15328]
+face x2 = +delta: pieces 64, failed 64, max z over [0,T] 14.6236121454 (need < 7), min V(T) 1651.19598772 (need > 1541)
+  face -1 piece (0,0) FAIL Z V(T) [1653.27075,1653.7866]
+  face -1 piece (0,1) FAIL Z V(T) [1652.97635,1653.48804]
+  face -1 piece (0,2) FAIL Z V(T) [1652.68198,1653.18952]
+face x2 = -delta: pieces 64, failed 64, max z over [0,T] 14.6236121454 (need < 7), min V(T) 1651.19598772 (need > 1541)
+pieces whose 2000 time pieces (shared endpoints) cover [0, T]: 128 of 128
+RESULT: NOT CERTIFIED

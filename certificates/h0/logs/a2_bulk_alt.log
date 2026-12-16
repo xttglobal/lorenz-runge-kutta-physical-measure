@@ -1,0 +1,33 @@
+host HOST  date DATE  engine alt  nproc 6
+d46326432000e01be7bc8fec251508773be0cb65a2a89cbeb6aaf81b14992021  ./h0/a2cert/a2_c0map.cpp
+26cdec80c28c8ab8808fd6eeed77fa04a8338f6ac0be4fdf269fc0d13665f4a0  ./h0/a2cert/a2_bulk.py
+2ef58bb3dbc8f443822fcd8e859b1d01beff147dfe7e9abb2f739dba28d2ca8a  ./h0/a2cert/run_a2_bulk.sh
+b5ef4d60853c887cb7255994b0d79b4294e0518f26beb1b52001e017be03edf1  ./h0/a2cert/../centre_curve.txt
+d35df6abe7a63bdddd7af90018cb6c30d77def2124f1e1617bf2057fcc8eb5a7  ./h0/a2cert/../L_r.txt
+83cf9d5327b7c543e6b807d6a65d5273b38a0661fcd82f59287502f4e2ee8ab5  ./h0/a2cert/../../d_statement/tucker_cone.py
+1761265eb566d74cf1118af426538d57c5389011ca73b635f956d13ceea50046  ./h0/a2cert/../../tucker_data/ResultFile
+g++ (GCC) 16.2.1 20260810
+engine alt  nproc 6  s-domain [-87269/16384, 127673/16384]  window (28999/10000, 29001/10000)  delta = m = 1/65536  column 1/1024
+  sha256[:16] b5ef4d60853c887c centre_curve.txt
+  sha256[:16] d35df6abe7a63bdd L_r.txt
+  sha256[:16] 26cdec80c28c8ab8 a2_bulk.py
+  sha256[:16] d46326432000e01b a2_c0map.cpp
+round 0: 13435 pieces, 12603 passed so far, 1664 to split, 0 given up (326s)
+round 1: 1664 pieces, 13492 passed so far, 1550 to split, 0 given up (478s)
+round 2: 1550 pieces, 14329 passed so far, 1426 to split, 0 given up (604s)
+round 3: 1426 pieces, 15094 passed so far, 1322 to split, 0 given up (711s)
+round 4: 1322 pieces, 15811 passed so far, 1210 to split, 0 given up (812s)
+round 5: 1210 pieces, 16444 passed so far, 1154 to split, 0 given up (912s)
+round 6: 1154 pieces, 16990 passed so far, 1216 to split, 0 given up (999s)
+round 7: 1216 pieces, 17543 passed so far, 1326 to split, 0 given up (1061s)
+round 8: 1326 pieces, 18240 passed so far, 1258 to split, 0 given up (1119s)
+round 9: 1258 pieces, 19230 passed so far, 536 to split, 0 given up (1182s)
+round 10: 536 pieces, 19746 passed so far, 40 to split, 0 given up (1220s)
+round 11: 40 pieces, 19786 passed so far, 0 to split, 0 given up (1225s)
+passed pieces: 19786; covered s-intervals: [(-5.32647705078125, 2.8999), (2.9001, 7.79254150390625)]
+max L used 14.2141820174; min x-margin to [x_a', x_b'] 0.003982956162634986 (m = 1.52587890625e-05)
+control 10L: 302 of 19786 certified image boxes FAIL with 10 L (must be > 0)
+given up: 0 pieces
+total 1225s
+CERTIFIED
+exit 0  date DATE

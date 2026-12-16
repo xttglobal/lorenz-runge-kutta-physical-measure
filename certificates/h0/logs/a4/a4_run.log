@@ -1,0 +1,37 @@
+069001c50b731b6e3f0e2d8aaa1aa6062947646d9ea83ac065bc7587fb4f812a  h0/a4_cone.py
+7e73f09d1450ebcd90360bb8d0b1be9432a65a9272512163cb0e416dd3e8488f  h0/a4_wss.cpp
+020c3ffd99090519921444b13790e3e35294edc452e16269509fbd000a9a8d92  h0/a3_block.py
+d34a4dde74244fa8b69e5277c1f711a15b59a052752319119663312279fe2a38  h0/nr_cells.py
+7c0917c565cf401b5dee94337eadf2a563e5f9edd1dc13025cc8e99cc30d9c39  d_statement/tucker_cone.py
+520ca156a5bb667e1e0071ea88dce4ef397599d004f91f4c74b10711dfbe50d6  h0/run_a4.sh
+1761265eb566d74cf1118af426538d57c5389011ca73b635f956d13ceea50046  tucker_data/ResultFile
+g++ (GCC) 16.2.1 20260810
+python 3.14.10 mpmath 1.4.1 sympy 1.14.0
+Q4 = [-1/100,1/100]^3, kappa = 1/2, mu = 10, n = 4
+  (C) strong-stable cone, V = diag(1, -k^2, 1): Gershgorin lower bound 4.57822  ok
+  (G) backward growth rate of |x2| on K >= 22.8255  ok
+  (N) 14518 cells of N: max V_L <= 233.253 (need < 1541)  ok
+checks: CERTIFIED
+  control (C) V = diag(1, +k^2, 1): -8.95926 -> fails as required
+  control (C) weak-direction cone V = diag(1, 1, -k^2): -35.6754 -> fails as required
+RESULT: CERTIFIED
+engine main delta 1/100 kappa*delta 1/200 n 8 T 0.34 ZMAX 27 VMIN 1541
+face x2 = +delta: pieces 64, failed 0, max z over [0,T] 14.6234703555 (need < 27), min V(T) 1651.19513199 (need > 1541)
+face x2 = -delta: pieces 64, failed 0, max z over [0,T] 14.6234703555 (need < 27), min V(T) 1651.19513199 (need > 1541)
+pieces whose 2000 time pieces (shared endpoints) cover [0, T]: 128 of 128
+RESULT: CERTIFIED
+  face -1 piece (0,2) FAIL Z V(T) [1652.68113,1653.19037]
+face x2 = -delta: pieces 64, failed 64, max z over [0,T] 14.6234703555 (need < 7), min V(T) 1651.19513199 (need > 1541)
+pieces whose 2000 time pieces (shared endpoints) cover [0, T]: 128 of 128
+RESULT: NOT CERTIFIED
+engine alt delta 1/100 kappa*delta 1/200 n 8 T 0.34 ZMAX 27 VMIN 1541
+face x2 = +delta: pieces 64, failed 0, max z over [0,T] 14.6236121454 (need < 27), min V(T) 1651.19598772 (need > 1541)
+face x2 = -delta: pieces 64, failed 0, max z over [0,T] 14.6236121454 (need < 27), min V(T) 1651.19598772 (need > 1541)
+pieces whose 2000 time pieces (shared endpoints) cover [0, T]: 128 of 128
+RESULT: CERTIFIED
+  face -1 piece (0,2) FAIL Z V(T) [1652.68198,1653.18952]
+face x2 = -delta: pieces 64, failed 64, max z over [0,T] 14.6236121454 (need < 7), min V(T) 1651.19598772 (need > 1541)
+pieces whose 2000 time pieces (shared endpoints) cover [0, T]: 128 of 128
+RESULT: NOT CERTIFIED
+elapsed 24 s
+ALL AS EXPECTED

@@ -1,0 +1,7 @@
+round 0: 821 pieces, 47 bad
+round 1: 868 pieces, 0 bad
+last run of a3_cover over the final cover: exit status 0; its last lines:
+  pieces 868 bad 0 return times in [0.55006772704244311, 2.2203068818078955]
+  CERTIFIED
+final: 868 pieces, bad 0; ends [-87269/16384, 127673/16384] = [x_a', x_b']: True; only gap [(Fraction(12754359378495, 4398046511104), Fraction(12754360427071, 4398046511104))] (must be W = [12754359378495/4398046511104, 12754360427071/4398046511104])
+RESULT: CERTIFIED

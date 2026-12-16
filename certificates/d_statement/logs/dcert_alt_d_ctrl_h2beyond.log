@@ -1,0 +1,9 @@
+params d_statement/dcert_params.txt engine alt stage d h2beyond 1e-2 5e-3 d_statement/out/dcert_alt_chain9.txt d_statement/out/dcert_alt_chain10.txt d_statement/out/dcert_alt_chain11.txt  cells 7259
+d_statement/out/dcert_alt_chain9.txt: 600 boxes; first box in {u<-alpha,|v|<H}: -1, in {u>alpha,|v|<H}: -1; boxes meeting the slab: 0, max |v| there 0, of them not in |v|<H: 0
+  this chain: item 1 fails (no box in a side region with |v|<H)
+d_statement/out/dcert_alt_chain10.txt: 600 boxes; first box in {u<-alpha,|v|<H}: -1, in {u>alpha,|v|<H}: -1; boxes meeting the slab: 0, max |v| there 0, of them not in |v|<H: 0
+  this chain: item 1 fails (no box in a side region with |v|<H)
+d_statement/out/dcert_alt_chain11.txt: 600 boxes; first box in {u<-alpha,|v|<H}: -1, in {u>alpha,|v|<H}: -1; boxes meeting the slab: 0, max |v| there 0, of them not in |v|<H: 0
+  this chain: item 1 fails (no box in a side region with |v|<H)
+FAIL: no chain crosses D horizontally
+NOT CERTIFIED: first failure at no chain crosses D horizontally

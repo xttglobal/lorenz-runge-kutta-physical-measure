@@ -1,0 +1,72 @@
+engine alt
+3d7c6fabb19b0331d32af51aab43e989fd880b0f9c8c8e7888d06e4cab16f4b9  d_statement/capd_dcert.cpp
+024a28cd62ed1631c07ac080b99457a1d4dd711666e763019089c79979f30571  d_statement/dcert_params.txt
+333121374ce13dbc800e986759fe306e891706c94550abf202d9415f49bc0bbd  d_statement/dcert_cone.py
+c001161963eedb61426608fc939cbd3dc3fa02dfed8fca42c685b97f799e1716  d_statement/dcert_chain_check.py
+7c0917c565cf401b5dee94337eadf2a563e5f9edd1dc13025cc8e99cc30d9c39  d_statement/tucker_cone.py
+60ec8b951f2d8d8dbd08478b4811535378517dbd382e015c8754ddc088492337  d_statement/run_dcert.sh
+1761265eb566d74cf1118af426538d57c5389011ca73b635f956d13ceea50046  tucker_data/ResultFile
+g++ (GCC) 16.2.1 20260810
+python 3.14.10 mpmath 1.4.1
+== a: capd_dcert a 1e-9 0 RL
+   a -> CERTIFIED   [expected C: as expected]
+== a_ctrl_shift: capd_dcert a 1e-9 10 RL
+   a_ctrl_shift -> NOT CERTIFIED: first failure at krawczyk   [expected N at 'krawczyk': as expected]
+== a_ctrl_sides: capd_dcert a 1e-9 0 LR
+   a_ctrl_sides -> NOT CERTIFIED: first failure at itinerary box 0   [expected N at 'itinerary box 0': as expected]
+== b: capd_dcert b 1e-4 1e-7 2 1 100 L
+   b -> CERTIFIED   [expected C: as expected]
+== b_ctrl_a1: capd_dcert b 1 1e-7 2 1 100 L
+   b_ctrl_a1 -> NOT CERTIFIED: first failure at B not in N_R   [expected N at 'B not in N_R': as expected]
+== b_ctrl_side: capd_dcert b 1e-4 1e-7 2 1 100 R
+   b_ctrl_side -> NOT CERTIFIED: first failure at side of P(B)   [expected N at 'side of P(B)': as expected]
+== b_ctrl_m5: capd_dcert b 1e-4 1e-7 5 1 100 L
+   b_ctrl_m5 -> NOT CERTIFIED: first failure at cone condition   [expected N at 'cone condition': as expected]
+== b_ctrl_cover: capd_dcert b 1e-4 1e-7 2 1 100 L
+   b_ctrl_cover -> NOT CERTIFIED: first failure at covering E+   [expected N at 'covering E+': as expected]
+== chain9: capd_dcert chain 9 600 1e-4 1e-7 L d_statement/out/dcert_alt_chain9.txt
+   chain9 -> CERTIFIED   [expected C: as expected]
+== chain10: capd_dcert chain 10 600 1e-4 1e-7 L d_statement/out/dcert_alt_chain10.txt
+   chain10 -> CERTIFIED   [expected C: as expected]
+== chain11: capd_dcert chain 11 600 1e-4 1e-7 L d_statement/out/dcert_alt_chain11.txt
+   chain11 -> CERTIFIED   [expected C: as expected]
+== chain_ctrl_side: capd_dcert chain 9 10 1e-4 1e-7 R d_statement/out/dcert_alt_chainctrl.txt
+   chain_ctrl_side -> NOT CERTIFIED: first failure at chain box 0 step 1 side   [expected N at 'step 1 side': as expected]
+== chaincheck: python3 -I dcert_chain_check.py L d_statement/out/dcert_alt_chain9.txt d_statement/out/dcert_alt_chain10.txt d_statement/out/dcert_alt_chain11.txt
+   chaincheck -> CERTIFIED   [expected C: as expected]
+== chaincheck_ctrl: python3 -I dcert_chain_check.py R d_statement/out/dcert_alt_chain9.txt
+   chaincheck_ctrl -> NOT CERTIFIED: first failure at dcert_alt_chain9.txt box 0 step 1 side   [expected N at 'step 1 side': as expected]
+== c9: capd_dcert c 9 1e-2 5e-3 8 4 d_statement/out/dcert_alt_c9.json
+   c9 -> CERTIFIED   [expected C: as expected]
+== c10: capd_dcert c 10 1e-2 5e-3 8 4 d_statement/out/dcert_alt_c10.json
+   c10 -> CERTIFIED   [expected C: as expected]
+== c11: capd_dcert c 11 1e-2 5e-3 8 4 d_statement/out/dcert_alt_c11.json
+   c11 -> CERTIFIED   [expected C: as expected]
+== gl_ctrl: capd_dcert gl 1e-3
+   gl_ctrl -> NOT CERTIFIED: first failure at exception (Gamma_L)   [expected N at 'exception (Gamma_L)': as expected]
+== c9_ctrl_alpha: capd_dcert c 9 1e-1 5e-3 8 4 d_statement/out/dcert_alt_c9ctrl.json
+   c9_ctrl_alpha -> NOT CERTIFIED: first failure at D not in int N   [expected N at 'D not in int N': as expected]
+== cone: python3 -I dcert_cone.py 1 0 d_statement/out/dcert_alt_c9.json d_statement/out/dcert_alt_c10.json d_statement/out/dcert_alt_c11.json
+   cone -> CERTIFIED   [expected C: as expected]
+== cone_ctrl_kappa0: python3 -I dcert_cone.py 0 0 d_statement/out/dcert_alt_c9.json d_statement/out/dcert_alt_c10.json d_statement/out/dcert_alt_c11.json
+   cone_ctrl_kappa0 -> NOT CERTIFIED: first failure at j=9 piece 0: an image edge vector meets the Tucker-vertical line (direction undetermined)   [expected N at 'undetermined': as expected]
+== cone_ctrl_rot10: python3 -I dcert_cone.py 1 10 d_statement/out/dcert_alt_c9.json d_statement/out/dcert_alt_c10.json d_statement/out/dcert_alt_c11.json
+   cone_ctrl_rot10 -> NOT CERTIFIED: first failure at j=9 piece 0 cell (-1115, -711) edge +: image angle [5.8187, 7.0502] deg not in the interior of [+2.82809774639546774e+00, +1.05074131171047860e+01] (+ 10) deg   [expected N at 'not in the interior': as expected]
+== d9: capd_dcert d 9 1e-2 5e-3 d_statement/out/dcert_alt_chain9.txt
+   d9 -> CERTIFIED   [expected C: as expected]
+== d9_ctrl_H1e-3: capd_dcert d 9 1e-2 1e-3 d_statement/out/dcert_alt_chain9.txt
+   d9_ctrl_H1e-3 -> NOT CERTIFIED: first failure at no chain crosses D horizontally   [expected N at 'no chain crosses': as expected]
+== d10: capd_dcert d 10 1e-2 5e-3 d_statement/out/dcert_alt_chain10.txt
+   d10 -> CERTIFIED   [expected C: as expected]
+== d10_ctrl_H1e-3: capd_dcert d 10 1e-2 1e-3 d_statement/out/dcert_alt_chain10.txt
+   d10_ctrl_H1e-3 -> NOT CERTIFIED: first failure at no chain crosses D horizontally   [expected N at 'no chain crosses': as expected]
+== d11: capd_dcert d 11 1e-2 5e-3 d_statement/out/dcert_alt_chain11.txt
+   d11 -> CERTIFIED   [expected C: as expected]
+== d11_ctrl_H1e-3: capd_dcert d 11 1e-2 1e-3 d_statement/out/dcert_alt_chain11.txt
+   d11_ctrl_H1e-3 -> NOT CERTIFIED: first failure at no chain crosses D horizontally   [expected N at 'no chain crosses': as expected]
+== d_ctrl_h2beyond: capd_dcert d h2beyond 1e-2 5e-3 d_statement/out/dcert_alt_chain9.txt d_statement/out/dcert_alt_chain10.txt d_statement/out/dcert_alt_chain11.txt
+   d_ctrl_h2beyond -> NOT CERTIFIED: first failure at no chain crosses D horizontally   [expected N at 'no chain crosses': as expected]
+== d_ctrl_tplus: capd_dcert d tplus 1e-2 5e-3 d_statement/out/dcert_alt_chain9.txt d_statement/out/dcert_alt_chain10.txt d_statement/out/dcert_alt_chain11.txt
+   d_ctrl_tplus -> NOT CERTIFIED: first failure at no chain crosses D horizontally   [expected N at 'no chain crosses': as expected]
+elapsed 483 s
+ALL AS EXPECTED

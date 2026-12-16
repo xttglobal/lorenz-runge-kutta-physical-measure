@@ -1,0 +1,13 @@
+d4e39cf576bb2685e2a979dde67465d3192f676f6bb15da1195804985f9d4a16  itinerary/nr_disc.py
+47dab9f8fe9270f820947721f9ae788e288f62293ccb752b1b073be1a7493df6  itinerary/run_nr_disc.sh
+1761265eb566d74cf1118af426538d57c5389011ca73b635f956d13ceea50046  tucker_data/ResultFile
+python 3.14.10
+ResultFile sha256 1761265eb566d74cf1118af426538d57c5389011ca73b635f956d13ceea50046: 7259 lines, N has 14518 cells
+edge-connected components of N: 2, sizes [7259, 7259]; N_R (centres in {y < x}) found: True; S(N_R) = N minus N_R: True
+N_R: components 1  vertices 8943  edges 16201  squares 7259  Euler characteristic 1  boundary edges 3366  pinch vertices 0
+N_R is a closed topological disc: True
+control (i) one interior cell (-715, 141) removed: disc False (must be False), Euler characteristic 0
+control (ii) cell (-1131, -239) added at a vertex only: disc False (must be False), components 2, pinch vertices 1
+control (iii) cells NW and SE of the vertex (-1126, -234) removed: disc False (must be False), components 1, pinch vertices 1, Euler characteristic -1
+RESULT CERTIFIED
+elapsed 0 s

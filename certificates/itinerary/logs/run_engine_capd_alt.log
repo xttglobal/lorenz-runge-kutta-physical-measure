@@ -1,0 +1,10 @@
+c112c8957a09b7cf92f4ba437b257e3148e3b7593dc86abaf157ed7150434b5c  itinerary/capd_itinerary.cpp
+45a23589e7050b21b19010d71c70e973381ee45f3112d8ed03bf3ea9799a3a7a  itinerary/arb_itinerary.c
+81857c3b99f2603ac26b28818c0ff1a13eaaf09c1214afe6a40cee3c0369f7da  itinerary/run_engine.sh
+g++ (GCC) 16.2.1 20260810
+== capd_alt: itinerary/build/capd_alt/capd_itinerary 28 28 27 30 1e-5 1e-15 1e-10 3 27 horect2 1 RLLLLLLLLLLLLLLLLLLLLLLLLLR
+   -> CERTIFIED   [expected C: as expected]
+== capd_alt_ctrl_pattern: itinerary/build/capd_alt/capd_itinerary 28 28 27 30 1e-5 1e-15 1e-10 3 27 horect2 1 RLLLLLLLLLLLLLLLLLLLLLLLLLL
+   -> NOT CERTIFIED: first failure at hit 27 pattern   [expected N at 'hit 27 pattern': as expected]
+elapsed 8 s
+ALL AS EXPECTED

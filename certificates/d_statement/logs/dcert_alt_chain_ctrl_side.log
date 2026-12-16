@@ -1,0 +1,8 @@
+params d_statement/dcert_params.txt engine alt stage chain 9 10 1e-4 1e-7 R d_statement/out/dcert_alt_chainctrl.txt  cells 7259
+chain intervals: 10, shared endpoints, cover [s_lo, s_hi]: 1
+FAIL: chain box 0 step 1 side
+FAIL: chain box 1 step 1 side
+FAIL: chain box 2 step 1 side
+FAIL: chain box 3 step 1 side
+chain j=9: 10 boxes, widest final box 0.1450820516741933
+NOT CERTIFIED: first failure at chain box 0 step 1 side

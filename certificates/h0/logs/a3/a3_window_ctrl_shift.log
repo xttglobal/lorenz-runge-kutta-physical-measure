@@ -1,0 +1,4 @@
+pieces 256  W = [2.9010055698122414, 2.9010058082308205]  e = 0.01  e3 = [1, 1]  sqrt_a = 0.5  side = 1  order = 20
+FAIL: piece 0: CAPD: PoincareMap error: possible nontransversal return to the section 
+pieces whose 400 time pieces (shared endpoints) cover [0, t_hit]: 0 of 256
+NOT CERTIFIED: piece 0: CAPD: PoincareMap error: possible nontransversal return to the section 

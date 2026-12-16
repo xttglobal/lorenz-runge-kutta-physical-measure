@@ -1,0 +1,5 @@
+params d_statement/dcert_params.txt engine main stage d 11 1e-2 1e-3 d_statement/out/dcert_main_chain11.txt  cells 7259
+d_statement/out/dcert_main_chain11.txt: 600 boxes; first box in {u<-alpha,|v|<H}: -1, in {u>alpha,|v|<H}: 73; boxes meeting the slab: 379, max |v| there 0.0032749603006680711, of them not in |v|<H: 248
+  this chain: item 1 fails (no box in a side region with |v|<H); item 2 fails (a box meets the slab outside |v|<H)
+FAIL: no chain crosses D horizontally
+NOT CERTIFIED: first failure at no chain crosses D horizontally

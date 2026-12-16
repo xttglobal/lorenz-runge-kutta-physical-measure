@@ -1,0 +1,6 @@
+d_statement/out/dcert_main_chain9.txt: 600 boxes, 15 returns each, contiguous from s_lo to s_hi of dcert_params.txt (j = 9): True
+  FAIL box 0 step 1: side
+  FAIL box 0 step 2: side
+  FAIL box 0 step 3: side
+  9000 boxes checked, 9000 failures; control (boxes moved onto y = x) rejected 9000/9000
+NOT CERTIFIED: first failure at dcert_main_chain9.txt box 0 step 1 side

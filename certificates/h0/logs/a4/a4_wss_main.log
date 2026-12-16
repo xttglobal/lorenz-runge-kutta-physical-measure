@@ -1,0 +1,5 @@
+engine main delta 1/100 kappa*delta 1/200 n 8 T 0.34 ZMAX 27 VMIN 1541
+face x2 = +delta: pieces 64, failed 0, max z over [0,T] 14.6234703555 (need < 27), min V(T) 1651.19513199 (need > 1541)
+face x2 = -delta: pieces 64, failed 0, max z over [0,T] 14.6234703555 (need < 27), min V(T) 1651.19513199 (need > 1541)
+pieces whose 2000 time pieces (shared endpoints) cover [0, T]: 128 of 128
+RESULT: CERTIFIED

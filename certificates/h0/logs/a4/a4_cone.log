@@ -1,0 +1,8 @@
+Q4 = [-1/100,1/100]^3, kappa = 1/2, mu = 10, n = 4
+  (C) strong-stable cone, V = diag(1, -k^2, 1): Gershgorin lower bound 4.57822  ok
+  (G) backward growth rate of |x2| on K >= 22.8255  ok
+  (N) 14518 cells of N: max V_L <= 233.253 (need < 1541)  ok
+checks: CERTIFIED
+  control (C) V = diag(1, +k^2, 1): -8.95926 -> fails as required
+  control (C) weak-direction cone V = diag(1, 1, -k^2): -35.6754 -> fails as required
+RESULT: CERTIFIED

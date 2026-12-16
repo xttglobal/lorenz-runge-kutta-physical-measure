@@ -1,0 +1,7 @@
+d_statement/out/dcert_alt_chain9.txt: 600 boxes, 15 returns each, contiguous from s_lo to s_hi of dcert_params.txt (j = 9): True
+  9000 boxes checked, 0 failures; control (boxes moved onto y = x) rejected 9000/9000
+d_statement/out/dcert_alt_chain10.txt: 600 boxes, 15 returns each, contiguous from s_lo to s_hi of dcert_params.txt (j = 10): True
+  9000 boxes checked, 0 failures; control (boxes moved onto y = x) rejected 9000/9000
+d_statement/out/dcert_alt_chain11.txt: 600 boxes, 15 returns each, contiguous from s_lo to s_hi of dcert_params.txt (j = 11): True
+  9000 boxes checked, 0 failures; control (boxes moved onto y = x) rejected 9000/9000
+CERTIFIED

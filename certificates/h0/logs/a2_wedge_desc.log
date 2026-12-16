@@ -1,0 +1,24 @@
+host HOST  date DATE
+178e3336bd6823ff9b6ddb988da170408731f586e553b29c91466f38404796a4  ./h0/a2cert/a2_wedge_desc.py
+8ee95f8910dcf52daa242e01e2336a15f94395ace42368231a20d0d0e9abdb4e  ./h0/a2cert/a2_window.py
+26cdec80c28c8ab8808fd6eeed77fa04a8338f6ac0be4fdf269fc0d13665f4a0  ./h0/a2cert/a2_bulk.py
+sigma_0 over all 7259 N_R cells: [-0.371046850, 0.386754624]
+  s=28999/10000 iter 0: sigma [-0.371046850, 0.386754624] -> [-0.112500737, 0.102315424]
+  s=28999/10000 iter 1: sigma [-0.112500737, 0.102315424] -> [-0.112500737, 0.102315424]
+side s = 28999/10000: descending limit [-0.112500737, 0.102315424]; certified-run sigma [-0.112500737, 0.102315424]; contained: True
+  s=29001/10000 iter 0: sigma [-0.371046850, 0.386754624] -> [-0.112500737, 0.102315424]
+  s=29001/10000 iter 1: sigma [-0.112500737, 0.102315424] -> [-0.112500737, 0.102315424]
+side s = 29001/10000: descending limit [-0.112500737, 0.102315424]; certified-run sigma [-0.112500737, 0.102315424]; contained: True
+total 39s
+RESULT: CONTAINED (the certified columns contain the arcs)
+--- control: run sigma shrunk by 1% (must be NOT CONTAINED)
+sigma_0 over all 7259 N_R cells: [-0.371046850, 0.386754624]
+  s=28999/10000 iter 0: sigma [-0.371046850, 0.386754624] -> [-0.112500737, 0.102315424]
+  s=28999/10000 iter 1: sigma [-0.112500737, 0.102315424] -> [-0.112500737, 0.102315424]
+side s = 28999/10000: descending limit [-0.112500737, 0.102315424]; certified-run sigma [-0.111375730, 0.101292270]; contained: False
+  s=29001/10000 iter 0: sigma [-0.371046850, 0.386754624] -> [-0.112500737, 0.102315424]
+  s=29001/10000 iter 1: sigma [-0.112500737, 0.102315424] -> [-0.112500737, 0.102315424]
+side s = 29001/10000: descending limit [-0.112500737, 0.102315424]; certified-run sigma [-0.111375730, 0.101292270]; contained: False
+total 41s
+RESULT: NOT CONTAINED
+ALL AS EXPECTED

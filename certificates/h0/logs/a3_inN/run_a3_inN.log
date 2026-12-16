@@ -1,0 +1,18 @@
+ee9222210f184b2a2f41506a9b53257ca71c825f1e4a4a0ce7be0e4e4d40b627  h0/a3_cover.cpp
+f5e512c6a5160a68004edcaa44ebb775f593cb597a8d8c03a22058f2f653413d  h0/a3_cover_inN.cpp
+33ab824cba6c9955e857ffe44413b7164fa4bc8566f69ed8efd84c6bf2ecd49f  h0/a3_cover_curve.py
+91386a70eca0b62c41d90485680a15aa027215726ad8bf7b47a0d85d392fa006  h0/a3_window_prep_lib.py
+c445cbd1c2c44e01e6c3df20a1599528bba037a5fe7f22e88dc72a2256bcae63  h0/a3_x3bound.py
+8c9e4eae76801dfaff13d06c9b78283f116bf7579478a4ba35dc7e0f937da305  h0/centre_curve.py
+b5ef4d60853c887cb7255994b0d79b4294e0518f26beb1b52001e017be03edf1  h0/centre_curve.txt
+990ab1151da6741255a78434b663929bbdb3976df3d9b1228380df5fbb790f29  h0/run_a3_inN.sh
+1761265eb566d74cf1118af426538d57c5389011ca73b635f956d13ceea50046  tucker_data/ResultFile
+g++ (GCC) 16.2.1 20260810
+python 3.14.10 mpmath 1.4.1
+x3' > 0 on {x3 = -1/4} in Q: RESULT: CERTIFIED
+curve in N: RESULT: CERTIFIED
+face 1 in N: CERTIFIED
+face -1 in N: CERTIFIED
+control, whole face 1: NOT CERTIFIED: 22272 boxes
+elapsed 1076 s
+ALL: AS EXPECTED

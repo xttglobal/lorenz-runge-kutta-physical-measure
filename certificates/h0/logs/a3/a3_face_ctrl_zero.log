@@ -1,0 +1,10 @@
+BAD x2 [-1,1] x3 [-1,-0.75]
+BAD x2 [-1,1] x3 [-0.75,-0.5]
+BAD x2 [-1,1] x3 [-0.5,-0.25]
+BAD x2 [-1,1] x3 [-0.25,0]
+BAD x2 [-1,1] x3 [0,0.25]
+BAD x2 [-1,1] x3 [0.25,0.5]
+BAD x2 [-1,1] x3 [0.5,0.75]
+BAD x2 [-1,1] x3 [0.75,1]
+face x1 = 1*0, |x3| <= 1: boxes tried 8 failed leaves 8 max return time 0
+NOT CERTIFIED: 8 boxes

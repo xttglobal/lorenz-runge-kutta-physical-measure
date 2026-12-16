@@ -1,0 +1,27 @@
+020c3ffd99090519921444b13790e3e35294edc452e16269509fbd000a9a8d92  h0/a3_block.py
+b381dc4d70e9864594b02aff4822a7af36c17f57ff6ed4d5b6b581b31a0ab24c  h0/a3_window.cpp
+0354dd3c7552b1e2fea9a6875b96322c7159a6470a41bf0c92baf95cf3f967af  h0/a3_window_prep.py
+91386a70eca0b62c41d90485680a15aa027215726ad8bf7b47a0d85d392fa006  h0/a3_window_prep_lib.py
+ee9222210f184b2a2f41506a9b53257ca71c825f1e4a4a0ce7be0e4e4d40b627  h0/a3_cover.cpp
+33ab824cba6c9955e857ffe44413b7164fa4bc8566f69ed8efd84c6bf2ecd49f  h0/a3_cover_curve.py
+8c9e4eae76801dfaff13d06c9b78283f116bf7579478a4ba35dc7e0f937da305  h0/centre_curve.py
+b5ef4d60853c887cb7255994b0d79b4294e0518f26beb1b52001e017be03edf1  h0/centre_curve.txt
+15f913adecf1e7a41da04a44f3e84c7ede58762c74c2b5f06dea42d17d3cdea7  h0/run_a3.sh
+g++ (GCC) 16.2.1 20260810
+python 3.14.10 mpmath 1.4.1 sympy 1.14.0
+   block -> RESULT: CERTIFIED [as expected]
+   window_o20 -> CERTIFIED [as expected]
+   window_o30 -> CERTIFIED [as expected]
+   ctrl_sides -> NOT CERTIFIED: sign at s_0 [as expected]
+   ctrl_shift -> NOT CERTIFIED: piece 0: CAPD: PoincareMap error: possible nontransversal return to the section  [as expected]
+   ctrl_adjacent -> NOT CERTIFIED: piece 48: hit off the face x1 [0.0099450477411660472, 0.01000155912446103] x2 [5.6122039702742208e-05, 0.00012744445760863631] [as expected]
+   cover_curve_o20 -> RESULT: CERTIFIED [as expected]
+   cover_curve_o30 -> RESULT: CERTIFIED [as expected]
+   cover_ctrl_window -> NOT CERTIFIED: 42 pieces [as expected]
+   face_1_o20 -> CERTIFIED [as expected]
+   face_1_o30 -> CERTIFIED [as expected]
+   face_-1_o20 -> CERTIFIED [as expected]
+   face_-1_o30 -> CERTIFIED [as expected]
+   face_ctrl_zero -> NOT CERTIFIED: 8 boxes [as expected]
+elapsed 330 s
+ALL: AS EXPECTED

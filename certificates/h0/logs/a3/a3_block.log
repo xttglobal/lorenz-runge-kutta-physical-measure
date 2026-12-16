@@ -1,0 +1,13 @@
+identity (exact, sympy, as polynomials): True
+Q = [-1/100,1/100] x [-1/100,1/100] x [-1,1], V = diag(1, -1/4, -1/100), subdivision n = 6 per edge
+  F1 x1 exit face -: speed lower bound 0.112506  ok
+  F1 x1 exit face +: speed lower bound 0.112506  ok
+  F2 x2 entry face -: speed lower bound 0.222506  ok
+  F2 x2 entry face +: speed lower bound 0.222506  ok
+  F3 x3 entry face -: speed lower bound 2.66646  ok
+  F3 x3 entry face +: speed lower bound 2.66637  ok
+  C cone: Gershgorin lower bound for the least eigenvalue of V M + M^T V: m >= 0.0455884  ok
+checks: CERTIFIED
+  control C with V = diag(1, +a, +b): m >= -11.8001 -> fails as required
+  control F1 with e3 = 40: min outward speed >= -0.112567 -> fails as required
+RESULT: CERTIFIED

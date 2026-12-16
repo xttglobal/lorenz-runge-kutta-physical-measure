@@ -1,0 +1,35 @@
+host HOST  date DATE  engine main  nsplit 4
+d46326432000e01be7bc8fec251508773be0cb65a2a89cbeb6aaf81b14992021  ./h0/a2cert/a2_c0map.cpp
+1b7f1c9cf38596b647fb610abd58e994c26374a5232a3ea8a3733acafd4ee0a3  ./h0/a2cert/a2_c1map.cpp
+26cdec80c28c8ab8808fd6eeed77fa04a8338f6ac0be4fdf269fc0d13665f4a0  ./h0/a2cert/a2_bulk.py
+8ee95f8910dcf52daa242e01e2336a15f94395ace42368231a20d0d0e9abdb4e  ./h0/a2cert/a2_window.py
+96e4441a3ec70801520694cec500ee7b1fea5a780b7bd7fec16125db3135510f  ./h0/a2cert/run_a2_window.sh
+b5ef4d60853c887cb7255994b0d79b4294e0518f26beb1b52001e017be03edf1  ./h0/a2cert/../centre_curve.txt
+d35df6abe7a63bdddd7af90018cb6c30d77def2124f1e1617bf2057fcc8eb5a7  ./h0/a2cert/../L_r.txt
+83cf9d5327b7c543e6b807d6a65d5273b38a0661fcd82f59287502f4e2ee8ab5  ./h0/a2cert/../../d_statement/tucker_cone.py
+1761265eb566d74cf1118af426538d57c5389011ca73b635f956d13ceea50046  ./h0/a2cert/../../tucker_data/ResultFile
+faf0a96c1f92686905cde23e0e20e9666af9bedeb2b8cd6685bb392b5e44fa60  ./h0/a2cert/../../itinerary/logs/capd_main.log
+g++ (GCC) 16.2.1 20260810
+engine main  window (28999/10000, 29001/10000)  delta = m = 1/65536  column 1/1024  nsplit 4
+t^- box from capd_main.log (widened 1e-13): hit 1 t=[1.7301878467119707, 1.7301878467120213] x=[-5.2230842671250191, -5.2230842671219939] y=[-8.3465569629174166, -8.3465569629167202] z=[26.999999999998579, 27.000000000001421] y-x=[-3.1234726957
+  T: x [-5.223084267125119, -5.223084267121894]  eta [-7.806e-13, 1.111e-12]
+A at s = 28999/10000: image side L (S-reduced); reduced x [-4.034760250757, -4.034760249610] eta [1.235414e-04, 1.235421e-04]
+A at s = 29001/10000: image side R; reduced x [-4.063054747583, -4.063054746298] eta [-3.627741e-06, -3.626965e-06]
+side s = 28999/10000: sigma = dη/dx in [-0.112501, 0.102315]; 1218 columns k = -5349..-4132; max |η| in wedge 6.3779e-02 (9s)
+side s = 29001/10000: sigma = dη/dx in [-0.112501, 0.102315]; 1189 columns k = -5349..-4161; max |η| in wedge 6.2195e-02 (17s)
+  box tests: 0 of 2407 columns, 0 cells with L_pb, 0 failed so far (17s)
+  box tests: 400 of 2407 columns, 213 cells with L_pb, 0 failed so far (124s)
+  box tests: 800 of 2407 columns, 514 cells with L_pb, 0 failed so far (439s)
+  box tests: 1200 of 2407 columns, 615 cells with L_pb, 0 failed so far (518s)
+  box tests: 1600 of 2407 columns, 617 cells with L_pb, 0 failed so far (519s)
+  box tests: 2000 of 2407 columns, 617 cells with L_pb, 0 failed so far (646s)
+  box tests: 2400 of 2407 columns, 617 cells with L_pb, 0 failed so far (679s)
+t^- box: ok L 2.4519345606224703 E 1.111e-12 xmargin 0.10337752486434507
+L_pb computed on 617 cells: max 2.4519345606224703, min 1.628559552433804; 0 cells failed (L_pb = 1e9): []
+L_pb over the cells with finite bound: max 2.451935
+columns: 2407 tested, 0 failed; max L used 2.4519345606224703; min x-margin 0.10267766629398767 (m = 1.52587890625e-05)
+control 10 L_pb FAILS (as it must) at column s=28999/10000 k=-5297 x [-5.172852, -5.171875] η [-5.7611e-03, 5.2395e-03]: region leaves N_R, 10 L = 26.125486894416042, E 0.005761080294177157; L_pb certified there 1.9842592747209353
+control 10 L_pb: 1 failing column found after 53 tried (t^- box: pass or not tried) (must be > 0)
+total 688s
+CERTIFIED
+exit 0  date DATE

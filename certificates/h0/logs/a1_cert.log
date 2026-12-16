@@ -1,0 +1,26 @@
+47fe694daa543b6583aa5d8f58f863001b1cc57bc135e690de4c277111c0e010  h0/a1_cert.py
+8c9e4eae76801dfaff13d06c9b78283f116bf7579478a4ba35dc7e0f937da305  h0/centre_curve.py
+d34a4dde74244fa8b69e5277c1f711a15b59a052752319119663312279fe2a38  h0/nr_cells.py
+7c0917c565cf401b5dee94337eadf2a563e5f9edd1dc13025cc8e99cc30d9c39  d_statement/tucker_cone.py
+b5ef4d60853c887cb7255994b0d79b4294e0518f26beb1b52001e017be03edf1  h0/centre_curve.txt
+39141d23e6edf5abd111dad2f5afdc0db0090bc5812ca3f855217071fbc52976  h0/run_a1.sh
+1761265eb566d74cf1118af426538d57c5389011ca73b635f956d13ceea50046  tucker_data/ResultFile
+python 3.14.10 mpmath 1.4.1
+centre curve centre_curve.txt sha256 b5ef4d60853c887cb7255994b0d79b4294e0518f26beb1b52001e017be03edf1: x0 = -11/2, h = 1/8, 108 pieces, domain [-11/2, 8]
+N_R: 7259 cells, x-range [-171/32, 499/64] = [-5.343750, 7.796875], inside the domain
+(A1): 7259 of 7259 cells pass; worst slope margin m_r >= 0.06883050 at cell (-983, -93) (x-range [-4.2109, -4.1953]), L_max <= 14.528442
+      worst Tucker-angle margin >= 2.2450 deg at cell (-685, 147) (x-range [-2.1094, -2.0938], cone [+3.17553324791942408e+01, +3.67553324797472882e+01])
+      L_r written to h0/out/L_r.txt (sha256 d35df6abe7a63bdddd7af90018cb6c30d77def2124f1e1617bf2057fcc8eb5a7)
+      worst m_r per unit x-bin (m_r rounded down, 1/m_r up): [-6,-5): 0.0701 (L 14.3), [-5,-4): 0.0688 (L 14.6), [-4,-3): 0.0700 (L 14.3), [-3,-2): 0.0703 (L 14.3), [-2,-1): 0.0710 (L 14.1), [-1,0): 0.0736 (L 13.6), [0,1): 0.0783 (L 12.8), [1,2): 0.0841 (L 11.9), [2,3): 0.0886 (L 11.3), [3,4): 0.0946 (L 10.6), [4,5): 0.0999 (L 10.1), [5,6): 0.106 (L 9.43), [6,7): 0.111 (L 8.98), [7,8): 0.143 (L 7.00)
+control (i) Y' + 1/2: 7259 of 7259 cells fail (must be > 0)
+control (ii) cone of (-685, 147) narrowed to ('34.24533247947076', '34.265332479470764'): passes = False (must be False)
+X̄_R: middle piece [157/128, 315/256] in N_R: True
+control (iii) Y + 1/2 on the middle piece in N_R: False (must be False)
+grid-vertex check: point box at the common vertex of (-1129, -237) and its 3 neighbours meets 4 cells (must be >= 4)
+X̄_R ⊂ N_R certified on [x_a', x_b'] = [-87269/16384, 127673/16384] = [-5.326477, 7.792542] (each extension fails at 2^-14)
+controls and checks: all as expected
+exit 0
+d35df6abe7a63bdddd7af90018cb6c30d77def2124f1e1617bf2057fcc8eb5a7  h0/out/L_r.txt
+d35df6abe7a63bdddd7af90018cb6c30d77def2124f1e1617bf2057fcc8eb5a7  h0/L_r.txt
+out/L_r.txt identical to L_r.txt: yes
+elapsed 23 s

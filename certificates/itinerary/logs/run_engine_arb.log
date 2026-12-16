@@ -1,0 +1,19 @@
+c112c8957a09b7cf92f4ba437b257e3148e3b7593dc86abaf157ed7150434b5c  itinerary/capd_itinerary.cpp
+45a23589e7050b21b19010d71c70e973381ee45f3112d8ed03bf3ea9799a3a7a  itinerary/arb_itinerary.c
+81857c3b99f2603ac26b28818c0ff1a13eaaf09c1214afe6a40cee3c0369f7da  itinerary/run_engine.sh
+gcc (GCC) 16.2.1 20260810
+flint 3.6.0
+== arb_main: itinerary/build/arb/arb_itinerary 28 28 27 24 128 64 1e-7 1e-20 1e-14 2 27 1 RLLLLLLLLLLLLLLLLLLLLLLLLLR
+   -> CERTIFIED   [expected C: as expected]
+== arb_ctrl_mirror: itinerary/build/arb/arb_itinerary 28 28 27 24 128 64 1e-7 1e-20 1e-14 2 27 -1 LRRRRRRRRRRRRRRRRRRRRRRRRRL
+   -> CERTIFIED   [expected C: as expected]
+== arb_ctrl_pattern: itinerary/build/arb/arb_itinerary 28 28 27 24 128 64 1e-7 1e-20 1e-14 2 27 1 RLLLLLLLLLLLLLLLLLLLLLLLLLL
+   -> NOT CERTIFIED: first failure at hit 27 pattern   [expected N at 'hit 27 pattern': as expected]
+== arb_ctrl_homoclinic: itinerary/build/arb/arb_itinerary 13.92655740 13.92655742 20 24 128 64 1e-7 1e-13 1e-14 2 2 1 ??
+   -> NOT CERTIFIED: first failure at set width blew up at t ~ 6.05469   [expected N at 'blew up': as expected]
+== arb_cmp_below: itinerary/build/arb/arb_itinerary 13.92650000 13.92650002 20 24 128 64 1e-7 1e-13 1e-14 2 2 1 RR
+   -> CERTIFIED   [expected C: as expected]
+== arb_cmp_above: itinerary/build/arb/arb_itinerary 13.92660000 13.92660002 20 24 128 64 1e-7 1e-13 1e-14 2 2 1 RL
+   -> CERTIFIED   [expected C: as expected]
+elapsed 12 s
+ALL AS EXPECTED

@@ -1,0 +1,13 @@
+f8f264c951cdf28c7aac9906b3cb810f3622ae800b648b98930616e94e8615ba  itinerary/separation_check.py
+bf682589dddd9ad8ea79e1cdd10333e1576cc5bdce7ce9f1ae958dcbbbf39304  itinerary/run_separation.sh
+1761265eb566d74cf1118af426538d57c5389011ca73b635f956d13ceea50046  tucker_data/ResultFile
+python 3.14.10 mpmath 1.4.1 sympy 1.14.0
+ResultFile sha256 1761265eb566d74cf1118af426538d57c5389011ca73b635f956d13ceea50046 bytes 1117886
+coordinate change x = x1 + x2, y = K2 x1 + K3 x2, z = x3 maps Lorenz to Tucker (2): True
+CONTROL: rectangles meeting the line x = 0 (must be > 0): 15
+rectangles 7259 distinct 7259
+in {y > x}: 1461  in {y < x}: 5798  meeting y = x: 0
+rectangles whose S-image is also listed: 0
+sector endpoints (columns 6, 7): smallest a = -1.50095856322656496, largest b = 53.3477159406298611 deg; openings b - a in [5.0000000000002629, 14.78547068738927826] deg; all in (-45, 90) deg with a < b: True
+SEPARATION HOLDS (N = F u S(F) splits as N_R = N cap {y<x}, N_L = N cap {y>x} = S(N_R))
+elapsed 3 s

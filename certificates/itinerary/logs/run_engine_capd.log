@@ -1,0 +1,24 @@
+c112c8957a09b7cf92f4ba437b257e3148e3b7593dc86abaf157ed7150434b5c  itinerary/capd_itinerary.cpp
+45a23589e7050b21b19010d71c70e973381ee45f3112d8ed03bf3ea9799a3a7a  itinerary/arb_itinerary.c
+81857c3b99f2603ac26b28818c0ff1a13eaaf09c1214afe6a40cee3c0369f7da  itinerary/run_engine.sh
+g++ (GCC) 16.2.1 20260810
+== capd_main: itinerary/build/capd/capd_itinerary 28 28 27 20 1e-6 1e-18 1e-12 1 27 rect2 1 RLLLLLLLLLLLLLLLLLLLLLLLLLR
+   -> CERTIFIED   [expected C: as expected]
+== capd_ctrl_mirror: itinerary/build/capd/capd_itinerary 28 28 27 20 1e-6 1e-18 1e-12 1 27 rect2 -1 LRRRRRRRRRRRRRRRRRRRRRRRRRL
+   -> CERTIFIED   [expected C: as expected]
+== capd_ctrl_pattern: itinerary/build/capd/capd_itinerary 28 28 27 20 1e-6 1e-18 1e-12 1 27 rect2 1 RLLLLLLLLLLLLLLLLLLLLLLLLLL
+   -> NOT CERTIFIED: first failure at hit 27 pattern   [expected N at 'hit 27 pattern': as expected]
+== capd_ctrl_homoclinic: itinerary/build/capd/capd_itinerary 13.92655740 13.92655742 20 20 1e-6 1e-13 1e-12 1 2 rect2 1 ??
+   -> NOT CERTIFIED: first failure at exception before all returns were computed   [expected N at 'exception': as expected]
+== capd_cmp_below: itinerary/build/capd/capd_itinerary 13.92650000 13.92650002 20 20 1e-6 1e-13 1e-12 1 2 rect2 1 RR
+   -> CERTIFIED   [expected C: as expected]
+== capd_cmp_above: itinerary/build/capd/capd_itinerary 13.92660000 13.92660002 20 20 1e-6 1e-13 1e-12 1 2 rect2 1 RL
+   -> CERTIFIED   [expected C: as expected]
+== capd_ctrl_block_etaz: itinerary/build/capd/capd_itinerary 28 28 27 20 1e-6 1e-18 1e-15 1 27 rect2 1 RLLLLLLLLLLLLLLLLLLLLLLLLLR
+   -> NOT CERTIFIED: block check failed   [expected N at 'block check failed': as expected]
+== capd_ctrl_block_etas: itinerary/build/capd/capd_itinerary 28 28 27 20 1e-6 1e-6 1e-12 1 27 rect2 1 RLLLLLLLLLLLLLLLLLLLLLLLLLR
+   -> NOT CERTIFIED: block check failed   [expected N at 'block check failed': as expected]
+== capd_ctrl_block_q: itinerary/build/capd/capd_itinerary 28 28 27 20 1e-6 1e-18 1e-12 0.5 27 rect2 1 RLLLLLLLLLLLLLLLLLLLLLLLLLR
+   -> NOT CERTIFIED: block check failed   [expected N at 'block check failed': as expected]
+elapsed 7 s
+ALL AS EXPECTED

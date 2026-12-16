@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "The Runge–Kutta discretisation of the Lorenz system has a unique physical measure near the attractor for small steps: Lean formalisation and certified computations"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/lorenz-runge-kutta-physical-measure"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-16
+keywords:
+  - "Lorenz attractor"
+  - "physical measure"
+  - "Runge–Kutta method"
+  - "singular hyperbolicity"
+  - "statistical stability"
+  - "transfer operator"
+  - "interval arithmetic"
+  - "Lean 4"

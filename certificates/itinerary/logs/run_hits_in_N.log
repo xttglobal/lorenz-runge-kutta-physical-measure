@@ -1,0 +1,98 @@
+3762a6a825e09ed40c661f679df8ccc9aea14001fca8a7aeafd25095cc6df654  itinerary/hits_in_N.py
+8a5ce5dff4184968665ec608c6d54561fe2238b6e9b1f8806dcf08de3a60c508  itinerary/run_hits_in_N.sh
+1761265eb566d74cf1118af426538d57c5389011ca73b635f956d13ceea50046  tucker_data/ResultFile
+faf0a96c1f92686905cde23e0e20e9666af9bedeb2b8cd6685bb392b5e44fa60  itinerary/logs/capd_main.log
+e9e4557c0345b3004a9bf8f0e07bc9d792cc075a89f09778e0bb2c23130f0e59  itinerary/logs/capd_alt.log
+09e794a4ba014b1d5431caba2a0ab644977b5e7e1eb57a3e12d25653d8dcae2a  itinerary/logs/arb_main.log
+python 3.14.10 mpmath 1.4.1 sympy 1.14.0
+ResultFile sha256 1761265eb566d74cf1118af426538d57c5389011ca73b635f956d13ceea50046 cells in N 14518
+capd_main.log hit  1 in N: True cells met 1
+capd_main.log hit  2 in N: True cells met 1
+capd_main.log hit  3 in N: True cells met 1
+capd_main.log hit  4 in N: True cells met 1
+capd_main.log hit  5 in N: True cells met 1
+capd_main.log hit  6 in N: True cells met 1
+capd_main.log hit  7 in N: True cells met 1
+capd_main.log hit  8 in N: True cells met 1
+capd_main.log hit  9 in N: True cells met 1
+capd_main.log hit 10 in N: True cells met 1
+capd_main.log hit 11 in N: True cells met 1
+capd_main.log hit 12 in N: True cells met 1
+capd_main.log hit 13 in N: True cells met 1
+capd_main.log hit 14 in N: True cells met 1
+capd_main.log hit 15 in N: True cells met 1
+capd_main.log hit 16 in N: True cells met 1
+capd_main.log hit 17 in N: True cells met 1
+capd_main.log hit 18 in N: True cells met 1
+capd_main.log hit 19 in N: True cells met 1
+capd_main.log hit 20 in N: True cells met 1
+capd_main.log hit 21 in N: True cells met 1
+capd_main.log hit 22 in N: True cells met 1
+capd_main.log hit 23 in N: True cells met 1
+capd_main.log hit 24 in N: True cells met 1
+capd_main.log hit 25 in N: True cells met 1
+capd_main.log hit 26 in N: True cells met 1
+capd_main.log hit 27 in N: True cells met 1
+itinerary/logs/capd_main.log: all 27 hits in N: True; control (hits moved onto y = x) rejected 27/27
+capd_alt.log hit  1 in N: True cells met 1
+capd_alt.log hit  2 in N: True cells met 1
+capd_alt.log hit  3 in N: True cells met 1
+capd_alt.log hit  4 in N: True cells met 1
+capd_alt.log hit  5 in N: True cells met 1
+capd_alt.log hit  6 in N: True cells met 1
+capd_alt.log hit  7 in N: True cells met 1
+capd_alt.log hit  8 in N: True cells met 1
+capd_alt.log hit  9 in N: True cells met 1
+capd_alt.log hit 10 in N: True cells met 1
+capd_alt.log hit 11 in N: True cells met 1
+capd_alt.log hit 12 in N: True cells met 1
+capd_alt.log hit 13 in N: True cells met 1
+capd_alt.log hit 14 in N: True cells met 1
+capd_alt.log hit 15 in N: True cells met 1
+capd_alt.log hit 16 in N: True cells met 1
+capd_alt.log hit 17 in N: True cells met 1
+capd_alt.log hit 18 in N: True cells met 1
+capd_alt.log hit 19 in N: True cells met 1
+capd_alt.log hit 20 in N: True cells met 1
+capd_alt.log hit 21 in N: True cells met 1
+capd_alt.log hit 22 in N: True cells met 1
+capd_alt.log hit 23 in N: True cells met 1
+capd_alt.log hit 24 in N: True cells met 1
+capd_alt.log hit 25 in N: True cells met 1
+capd_alt.log hit 26 in N: True cells met 1
+capd_alt.log hit 27 in N: True cells met 1
+itinerary/logs/capd_alt.log: all 27 hits in N: True; control (hits moved onto y = x) rejected 27/27
+arb_main.log hit  1 in N: True cells met 2
+arb_main.log hit  2 in N: True cells met 1
+arb_main.log hit  3 in N: True cells met 1
+arb_main.log hit  4 in N: True cells met 1
+arb_main.log hit  5 in N: True cells met 2
+arb_main.log hit  6 in N: True cells met 1
+arb_main.log hit  7 in N: True cells met 1
+arb_main.log hit  8 in N: True cells met 1
+arb_main.log hit  9 in N: True cells met 1
+arb_main.log hit 10 in N: True cells met 1
+arb_main.log hit 11 in N: True cells met 1
+arb_main.log hit 12 in N: True cells met 1
+arb_main.log hit 13 in N: True cells met 2
+arb_main.log hit 14 in N: True cells met 1
+arb_main.log hit 15 in N: True cells met 2
+arb_main.log hit 16 in N: True cells met 2
+arb_main.log hit 17 in N: True cells met 1
+arb_main.log hit 18 in N: True cells met 2
+arb_main.log hit 19 in N: True cells met 2
+arb_main.log hit 20 in N: True cells met 2
+arb_main.log hit 21 in N: True cells met 2
+arb_main.log hit 22 in N: True cells met 2
+arb_main.log hit 23 in N: True cells met 2
+arb_main.log hit 24 in N: True cells met 4
+arb_main.log hit 25 in N: True cells met 1
+arb_main.log hit 26 in N: True cells met 2
+arb_main.log hit 27 in N: True cells met 2
+itinerary/logs/arb_main.log: all 27 hits in N: True; control (hits moved onto y = x) rejected 27/27
+control origin in N: False (must be False)
+control C+ in N: False (must be False)
+N in {xy < 72}: True (max of upper bounds of xy - 72 over cells: -16.0677)
+control: a box around C+ satisfies xy < 72: False (must be False)
+RESULT CERTIFIED
+elapsed 3 s
